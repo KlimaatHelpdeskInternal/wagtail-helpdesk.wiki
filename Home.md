@@ -1,1 +1,4 @@
-This is the documentation website for the KlimaatHelpdesk website project 
+This is the documentation website for the KlimaatHelpdesk website project.
+In this documentation you can find info about:
+
+[location](./Locations)
