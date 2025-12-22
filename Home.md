@@ -1,1 +1,1 @@
-Welcome to the website wiki!
+This is the documentation website for the KlimaatHelpdesk website project 
