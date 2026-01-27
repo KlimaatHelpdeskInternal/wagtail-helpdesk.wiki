@@ -9,7 +9,7 @@ We want to make sure that the content pages for the consumers are working, and a
 * werkt javascript, hoe testen we dit? 
 * werken de fonts
 * hebben alle dependencies http status 2??
-* open alle expters
+* open alle experts
   * zijn er plaatjes? 
   * werkt de link met "Bekijk de vragen beantwoord door ..."
   * werkt hun LinkedIn link, is het geldige URL
