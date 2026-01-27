@@ -23,6 +23,7 @@ We want to make sure that the content pages for the consumers are working, and a
      * verwijderen
      * wijzigen
      * toevoegen
+  * document uploaden 
 
 
 *
