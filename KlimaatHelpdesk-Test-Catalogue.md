@@ -1,5 +1,5 @@
 # Overview
-This catalogue documents all automated tests for klimaathelpdesk.org
+This catalogue documents all automated tests for klimaathelpdesk.org found in the [Klimaathelpdesk-e2e-tests](https://github.com/KlimaatHelpdeskInternal/klimaathelpdesk-e2e-tests) repository
 
 ---
 
