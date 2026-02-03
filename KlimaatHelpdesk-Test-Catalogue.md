@@ -58,6 +58,18 @@ This catalogue documents all automated tests for klimaathelpdesk.org found in th
 **POM**: `pages/AdminDashboard.ts` (not yet created)  
 **Related Issue**: [#9](https://github.com/KlimaatHelpdeskInternal/klimaathelpdesk-e2e-tests/issues/9)
 
+## Admin Content Management (`tests/admin/content.spec.ts`)
+*Strategy: Non-destructive testing to prevent pollution of production database.*
+
+| Test | Purpose | Status |
+|------|---------|--------|
+| Should update an existing "Concept" article | Verifies DB Write permissions (Safe Mode) | Test not yet created |
+| Should upload and delete a PDF document | Verifies S3 Storage Write permissions (Docs) | Test not yet created |
+| Should upload and delete an Image | Verifies S3 Storage Write permissions (Images) | Test not yet created |
+
+**POM**: `pages/AdminEditor.ts` (not yet created)  
+**Related Issue**: [#10](https://github.com/KlimaatHelpdeskInternal/klimaathelpdesk-e2e-tests/issues/10) & [#11](https://github.com/KlimaatHelpdeskInternal/klimaathelpdesk-e2e-tests/issues/11)
+
 ---
 
 # Infrastructure Tests
@@ -67,6 +79,7 @@ This catalogue documents all automated tests for klimaathelpdesk.org found in th
 |------|---------|--------|
 | Stylesheet should load correctly | Verifies CSS delivery | Test not yet created |
 | Fonts should load correctly | Verifies font hosting | Test not yet created |
+| Favicon should return HTTP 200 | Verifies static asset configuration | Test not yet created |
 | All dependencies should return HTTP 2xx | Verifies CDN/external resources | Test not yet created |
 | JavaScript should execute correctly | Verifies client-side functionality | Test not yet created |
 
