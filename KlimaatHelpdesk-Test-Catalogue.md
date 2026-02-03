@@ -68,7 +68,7 @@ This catalogue documents all automated tests for klimaathelpdesk.org found in th
 | Should upload and delete an Image | Verifies S3 Storage Write permissions (Images) | Test not yet created |
 
 **POM**: `pages/AdminEditor.ts` (not yet created)  
-**Related Issue**: [#10](https://github.com/KlimaatHelpdeskInternal/klimaathelpdesk-e2e-tests/issues/10) & [#11](https://github.com/KlimaatHelpdeskInternal/klimaathelpdesk-e2e-tests/issues/11)
+**Related Issue**: [#3](https://github.com/KlimaatHelpdeskInternal/klimaathelpdesk-e2e-tests/issues/3) & [#12](https://github.com/KlimaatHelpdeskInternal/klimaathelpdesk-e2e-tests/issues/12)
 
 ---
 
