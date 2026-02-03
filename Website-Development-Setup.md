@@ -10,11 +10,11 @@ The following need to be installed locally:
 * npm and Node.js ([Documentation](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm))
 
 ## Table of Contents
-* [GitHub Access](https://github.com/KlimaatHelpdeskInternal/website/wiki/_new#1-github-access)
-* [Setting up Repositories](https://github.com/KlimaatHelpdeskInternal/website/wiki/_new#2-setting-up-repositories)
-* [Setting up the database](https://github.com/KlimaatHelpdeskInternal/website/wiki/_new#3-setting-up-the-database)
-* [Download media & install Webpack](https://github.com/KlimaatHelpdeskInternal/website/wiki/_new#4-download-media--install-webpack)
-* [Add the local development variables](https://github.com/KlimaatHelpdeskInternal/website/wiki/_new#5-add-the-local-development-variables)
+* [GitHub Access](https://github.com/KlimaatHelpdeskInternal/website/wiki/Website-Development-Setup#1-github-access)
+* [Setting up Repositories](https://github.com/KlimaatHelpdeskInternal/website/wiki/Website-Development-Setup#2-setting-up-repositories)
+* [Setting up the database](https://github.com/KlimaatHelpdeskInternal/website/wiki/Website-Development-Setup#3-setting-up-the-database)
+* [Download media & install Webpack](https://github.com/KlimaatHelpdeskInternal/website/wiki/Website-Development-Setup#4-download-media--install-webpack)
+* [Add the local development variables](https://github.com/KlimaatHelpdeskInternal/website/wiki/Website-Development-Setup#5-add-the-local-development-variables)
 * [Documentation](https://github.com/KlimaatHelpdeskInternal/website/wiki/_new#documentation)
 
 ***
