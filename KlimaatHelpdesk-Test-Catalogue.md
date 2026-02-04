@@ -5,7 +5,8 @@ This catalogue documents all automated tests for klimaathelpdesk.org found in th
 
 # Consumer Tests
 
-## Homepage (`tests/consumer/homepage.spec.ts`)
+## Homepage
+(`tests/consumer/homepage.spec.ts`)
 | Test | Purpose | Status |
 |------|---------|--------|
 | Should display 10 articles | Verifies database connection | Test created |
@@ -16,7 +17,8 @@ This catalogue documents all automated tests for klimaathelpdesk.org found in th
 **POM**: `pages/Homepage.ts`  
 **Related Issue**: [#2](https://github.com/KlimaatHelpdeskInternal/klimaathelpdesk-e2e-tests/issues/2)
 
-## Experts Page (`tests/consumer/experts.spec.ts`)
+## Experts Page
+(`tests/consumer/experts.spec.ts`)
 | Test | Purpose | Status |
 |------|---------|--------|
 | Should display all experts | Verifies expert data retrieval | Test not yet created |
@@ -27,7 +29,8 @@ This catalogue documents all automated tests for klimaathelpdesk.org found in th
 **POM**: `pages/ExpertsPage.ts` (not yet created)  
 **Related Issue**: [#5](https://github.com/KlimaatHelpdeskInternal/klimaathelpdesk-e2e-tests/issues/5)
 
-## Klimaatlessnacks Page (`tests/consumer/klimaatlessnacks.spec.ts`)
+## Klimaatlessnacks Page
+(`tests/consumer/klimaatlessnacks.spec.ts`)
 | Test | Purpose | Status |
 |------|---------|--------|
 | Should navigate to `/klimaatlessnacks/` > "aardrijkskunde" page > "Globalisering & Duurzaam Voedsel" page | Verifies page accessibility | Test not yet created |
@@ -40,7 +43,8 @@ This catalogue documents all automated tests for klimaathelpdesk.org found in th
 
 # Admin Tests
 
-## Admin Login (`tests/admin/login.spec.ts`)
+## Admin Login
+(`tests/admin/login.spec.ts`)
 | Test | Purpose | Status |
 |------|---------|--------|
 | Should navigate to /admin/ | Verifies admin URL accessibility | Test not yet created |
@@ -50,7 +54,8 @@ This catalogue documents all automated tests for klimaathelpdesk.org found in th
 **POM**: `pages/AdminLogin.ts` (not yet created)  
 **Related Issue**: [#8](https://github.com/KlimaatHelpdeskInternal/klimaathelpdesk-e2e-tests/issues/8)
 
-## Admin Dashboard (`tests/admin/dashboard.spec.ts`)
+## Admin Dashboard
+(`tests/admin/dashboard.spec.ts`)
 | Test | Purpose | Status |
 |------|---------|--------|
 | Should display filled "laatste wijzigingen" table | Verifies dashboard data retrieval from database | Test not yet created |
@@ -58,7 +63,8 @@ This catalogue documents all automated tests for klimaathelpdesk.org found in th
 **POM**: `pages/AdminDashboard.ts` (not yet created)  
 **Related Issue**: [#9](https://github.com/KlimaatHelpdeskInternal/klimaathelpdesk-e2e-tests/issues/9)
 
-## Admin Content Management (`tests/admin/content.spec.ts`)
+## Admin Content Management
+(`tests/admin/content.spec.ts`)
 *Strategy: Non-destructive testing to prevent pollution of production database.*
 
 | Test | Purpose | Status |
@@ -74,7 +80,8 @@ This catalogue documents all automated tests for klimaathelpdesk.org found in th
 
 # Infrastructure Tests
 
-## Site-wide Assets (`tests/infrastructure/assets.spec.ts`)
+## Site-wide Assets
+(`tests/infrastructure/assets.spec.ts`)
 | Test | Purpose | Status |
 |------|---------|--------|
 | Stylesheet should load correctly | Verifies CSS delivery | Test not yet created |
