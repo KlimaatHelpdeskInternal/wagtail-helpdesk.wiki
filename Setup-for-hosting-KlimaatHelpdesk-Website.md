@@ -1,0 +1,1 @@
+The website is hosted in Render [Render.com]
