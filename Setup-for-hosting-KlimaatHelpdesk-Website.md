@@ -1,1 +1,1 @@
-The website is hosted in Render [Render.com]
+The website is hosted in Render [Render.com](Render.com)
