@@ -2,10 +2,12 @@
 This catalogue documents all automated tests for klimaathelpdesk.org found in the [Klimaathelpdesk-e2e-tests](https://github.com/KlimaatHelpdeskInternal/klimaathelpdesk-e2e-tests) repository
 
 ---
+# Test Catalogue
 
-# Consumer Tests
+## Consumer Tests
+Tests that test views, data and functionality that a consumer would interact with.
 
-## Homepage
+### Homepage
 (`tests/consumer/homepage.spec.ts`)
 | Test | Purpose | Status |
 |------|---------|--------|
@@ -17,7 +19,7 @@ This catalogue documents all automated tests for klimaathelpdesk.org found in th
 **POM**: `pages/Homepage.ts`  
 **Related Issue**: [#2](https://github.com/KlimaatHelpdeskInternal/klimaathelpdesk-e2e-tests/issues/2)
 
-## Experts Page
+### Experts Page
 (`tests/consumer/experts.spec.ts`)
 | Test | Purpose | Status |
 |------|---------|--------|
@@ -29,7 +31,7 @@ This catalogue documents all automated tests for klimaathelpdesk.org found in th
 **POM**: `pages/ExpertsPage.ts` (not yet created)  
 **Related Issue**: [#5](https://github.com/KlimaatHelpdeskInternal/klimaathelpdesk-e2e-tests/issues/5)
 
-## Klimaatlessnacks Page
+### Klimaatlessnacks Page
 (`tests/consumer/klimaatlessnacks.spec.ts`)
 | Test | Purpose | Status |
 |------|---------|--------|
@@ -41,9 +43,9 @@ This catalogue documents all automated tests for klimaathelpdesk.org found in th
 
 ---
 
-# Admin Tests
-
-## Admin Login
+## Admin Tests
+Tests that test views, data and functionality that an admin or editor would interact with.
+### Admin Login
 (`tests/admin/login.spec.ts`)
 | Test | Purpose | Status |
 |------|---------|--------|
@@ -54,7 +56,7 @@ This catalogue documents all automated tests for klimaathelpdesk.org found in th
 **POM**: `pages/AdminLogin.ts` (not yet created)  
 **Related Issue**: [#8](https://github.com/KlimaatHelpdeskInternal/klimaathelpdesk-e2e-tests/issues/8)
 
-## Admin Dashboard
+### Admin Dashboard
 (`tests/admin/dashboard.spec.ts`)
 | Test | Purpose | Status |
 |------|---------|--------|
@@ -63,7 +65,7 @@ This catalogue documents all automated tests for klimaathelpdesk.org found in th
 **POM**: `pages/AdminDashboard.ts` (not yet created)  
 **Related Issue**: [#9](https://github.com/KlimaatHelpdeskInternal/klimaathelpdesk-e2e-tests/issues/9)
 
-## Admin Content Management
+### Admin Content Management
 (`tests/admin/content.spec.ts`)
 *Strategy: Non-destructive testing to prevent pollution of production database.*
 
@@ -78,9 +80,10 @@ This catalogue documents all automated tests for klimaathelpdesk.org found in th
 
 ---
 
-# Infrastructure Tests
+## Infrastructure Tests
+Tests that test the overall connection of critical infrastructure.
 
-## Site-wide Assets
+### Site-wide Assets
 (`tests/infrastructure/assets.spec.ts`)
 | Test | Purpose | Status |
 |------|---------|--------|
