@@ -2,6 +2,9 @@
 The website is hosted in [Render.com](Render.com)
 The account to log in to Render is stored in the 1Password for KlimaatHelpdesk, named 'Render'
 
+#DNS
+The DNS is managed in CloudFlare. The account is located in 1Password
+
 # Code repository
 All code is stored in Github.
 ## Organisation KlimaatHelpdeskInternal 
@@ -30,3 +33,6 @@ It is linked to the Production branch of KlimaatHelpdeskInternal/website
 This is the postgres database that contains the SQL data for the website
 ### S3 storage
 This website is linked to the Shared service minio-server. It uses the bucket 'khprod'
+### GitLab 
+The website is linked to GitLab. If you ask a question it is automatically added as a GitLab item
+
