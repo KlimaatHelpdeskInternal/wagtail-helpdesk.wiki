@@ -18,34 +18,34 @@ This catalogue documents all automated tests for klimaathelpdesk.org found in th
 **POM**: `pages/consumer/Homepage.ts`  
 **Related Issue**: [#2](https://github.com/KlimaatHelpdeskInternal/klimaathelpdesk-e2e-tests/issues/2)
 
-| Status | Test | Purpose |
-| --- | --- | --- |
-| ✅ | Should display 10 articles | Verifies database connection |
-| ✅ | Should be in Dutch language | Verifies translation system |
-| ✅ | Should show "Stel je vraag" button | Verifies CTA visibility |
-| ✅ | "Werken bij" button in footer should navigate to /vacatures/ | Verifies footer link |
+| Status | ID | Test | Purpose |
+| --- | --- | --- | --- |
+| ✅ | `C-HOM-01` | Should display 10 articles | Verifies database connection |
+| ✅ | `C-HOM-02` | Should be in Dutch language | Verifies translation system |
+| ✅ | `C-HOM-03` | Should show "Stel je vraag" button | Verifies CTA visibility |
+| ✅ | `C-HOM-04` | "Werken bij" button in footer should navigate to /vacatures/ | Verifies footer link |
 
 ### Experts Page
 **Test location:** `Not implemented`  
 **POM**: `Not implemented`  
 **Related Issue**: [#5](https://github.com/KlimaatHelpdeskInternal/klimaathelpdesk-e2e-tests/issues/5)
 
-| Status | Test | Purpose |
-| --- | --- | --- |
-| 📅 | Should display all experts | Verifies expert data retrieval |
-| 📅 | Expert photos should be visible | Verifies image hosting |
-| 📅 | "Bekijk vragen van..." links should link to filtered questions | Verifies navigation |
-| 📅 | LinkedIn URLs should be valid | Verifies external links |
+| Status | ID | Test | Purpose |
+| --- | --- | --- | --- |
+| 📅 | `C-EXP-01` | Should display all experts | Verifies expert data retrieval |
+| 📅 | `C-EXP-02` | Expert photos should be visible | Verifies image hosting |
+| 📅 | `C-EXP-03` | "Bekijk vragen van..." links should link to filtered questions | Verifies navigation |
+| 📅 | `C-EXP-04` | LinkedIn URLs should be valid | Verifies external links |
 
 ### Klimaatlessnacks Page
 **Test location:** `Not implemented`  
 **POM**: `Not implemented`  
 **Related Issue**: [#6](https://github.com/KlimaatHelpdeskInternal/klimaathelpdesk-e2e-tests/issues/6)
 
-| Status | Test | Purpose |
-| --- | --- | --- |
-| 📅 | Should navigate to `/klimaatlessnacks/` > "aardrijkskunde" > "Globalisering" | Verifies page accessibility |
-| 📅 | Should download `AK-V-6-1-Globalisering.pdf` | Verifies document download functionality |
+| Status | ID | Test | Purpose |
+| --- | --- | --- | --- |
+| 📅 | `C-KLS-01` | Should navigate to `/klimaatlessnacks/` > "aardrijkskunde" > "Globalisering" | Verifies page accessibility |
+| 📅 | `C-KLS-02` | Should download `AK-V-6-1-Globalisering.pdf` | Verifies document download functionality |
 
 ---
 
@@ -57,31 +57,31 @@ This catalogue documents all automated tests for klimaathelpdesk.org found in th
 **POM**: `pages/admin/AdminLoginPage.ts` (inherits `AdminBasePage`)  
 **Related Issue**: [#8](https://github.com/KlimaatHelpdeskInternal/klimaathelpdesk-e2e-tests/issues/8)
 
-| Status | Test | Purpose |
-| --- | --- | --- |
-| 📅 | Should navigate to /admin/ | Verifies admin URL accessibility |
-| 📅 | Should successfully log in | Verifies authentication system |
-| 📅 | Should land on admin dashboard after login | Verifies post-login redirect |
+| Status | ID | Test | Purpose |
+| --- | --- | --- | --- |
+| ✅ | `A-LGN-01` | Should navigate to /admin/ | Verifies admin URL accessibility |
+| ✅ | `A-LGN-02` | Should successfully log in | Verifies authentication system |
+| ✅ | `A-LGN-03` | Should land on admin dashboard after login | Verifies post-login redirect |
 
 ### Admin Dashboard
 **Test location:** `Not implemented`  
 **POM**: `Not implemented`  
 **Related Issue**: [#9](https://github.com/KlimaatHelpdeskInternal/klimaathelpdesk-e2e-tests/issues/9)
 
-| Status | Test | Purpose |
-| --- | --- | --- |
-| 📅 | Should display filled "laatste wijzigingen" table | Verifies dashboard data retrieval from database |
+| Status | ID | Test | Purpose |
+| --- | --- | --- | --- |
+| 📅 | `A-DAS-01` | Should display filled "laatste wijzigingen" table | Verifies dashboard data retrieval from database |
 
 ### Admin Content Management
 **Test location:** `Not implemented`  
 **POM**: `Not implemented`  
 **Related Issue**: [#3](https://github.com/KlimaatHelpdeskInternal/klimaathelpdesk-e2e-tests/issues/3) & [#12](https://github.com/KlimaatHelpdeskInternal/klimaathelpdesk-e2e-tests/issues/12)
 
-| Status | Test | Purpose |
-| --- | --- | --- |
-| 📅 | Should update an existing "Concept" article | Verifies DB Write permissions (Safe Mode) |
-| 📅 | Should upload and delete a PDF document | Verifies S3 Storage Write permissions (Docs) |
-| 📅 | Should upload and delete an Image | Verifies S3 Storage Write permissions (Images) |
+| Status | ID | Test | Purpose |
+| --- | --- | --- | --- |
+| 📅 | `A-COM-01` | Should update an existing "Concept" article | Verifies DB Write permissions |
+| 📅 | `A-COM-02` | Should upload and delete a PDF document | Verifies S3 Storage Write permissions (Docs) |
+| 📅 | `A-COM-03` | Should upload and delete an Image | Verifies S3 Storage Write permissions (Images) |
 
 ---
 
@@ -93,13 +93,13 @@ This catalogue documents all automated tests for klimaathelpdesk.org found in th
 **POM**: `Not implemented`  
 **Related Issue**: [#7](https://github.com/KlimaatHelpdeskInternal/klimaathelpdesk-e2e-tests/issues/7)
 
-| Status | Test | Purpose |
-| --- | --- | --- |
-| 📅 | Stylesheet should load correctly | Verifies CSS delivery |
-| 📅 | Fonts should load correctly | Verifies font hosting |
-| 📅 | Favicon should return HTTP 200 | Verifies static asset configuration |
-| 📅 | All dependencies should return HTTP 2xx | Verifies CDN/external resources |
-| 📅 | JavaScript should execute correctly | Verifies client-side functionality |
+| Status | ID | Test | Purpose |
+| --- | --- | --- | --- |
+| 📅 | `I-SWA-01` | Stylesheet should load correctly | Verifies CSS delivery |
+| 📅 | `I-SWA-02` | Fonts should load correctly | Verifies font hosting |
+| 📅 | `I-SWA-03` | Favicon should return HTTP 200 | Verifies static asset configuration |
+| 📅 | `I-SWA-04` | All dependencies should return HTTP 2xx | Verifies CDN/external resources |
+| 📅 | `I-SWA-05` | JavaScript should execute correctly | Verifies client-side functionality |
 
 ---
 
@@ -121,6 +121,15 @@ npx playwright test tests/consumer/homepage.spec.ts
 6. Update this wiki catalogue with test details
 7. Create a pull request for your branch for code review
 8. After merge, update ticket status to "completed"
+
+## Test ID naming convention
+Test IDs are made up of three parts. Generally speaking, test IDs use the following naming convention:
+1. **Category (1 letter)**: `C` (Consumer), `A` (Admin) and `I` (Infrastructure).
+2. **Page (3 letters)**: Abbreviation based on the pagename (eg: `HOM` for Homepage)
+3. **Tracking number (2 numbers)**: Incrementally starts at `01`.
+
+Putting all the parts together in the order `part1-part2-part3` gives you the full ID
+> Example: `A-COM-02` stands for Category: Admin - Page: Content Management - Second test in the testset
 
 # Test Architecture
 Information about the test architecture can be found in the [klimaathelpdesk-e2e-tests repository](https://github.com/KlimaatHelpdeskInternal/klimaathelpdesk-e2e-tests/blob/main/docs/test-architecture.md)
