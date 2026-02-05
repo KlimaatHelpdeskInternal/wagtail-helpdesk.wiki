@@ -7,7 +7,7 @@ To migrate from FourDigits to Render we follow the following procedure
 * Restore the database backup to the database klimaathelpdeskprod, make sure the database is emptied
 * Restore the media files to the S3 storage bucket khprod, be sure to delete all files in a bucket
 * * This removes all files from the production bucket: mc rm --recursive --force kh_prod_test/khprod/
-** This adds all files from the extracted backupfile: mc cp --recursive C:\Users\chris\Downloads\klimaathelpdesk_download31012026\media_backup_FDS-4611\media kh_prod_test/khprod 
+* * This adds all files from the extracted backupfile: mc cp --recursive C:\Users\chris\Downloads\klimaathelpdesk_download31012026\media_backup_FDS-4611\media kh_prod_test/khprod 
 * Change the DNS record for www.klimaathelpdesk.org to a CNAME
 * Perform tests to see if everything is working
 * Restore access to users by setting the "Can access Wagtail admin" flag to true
