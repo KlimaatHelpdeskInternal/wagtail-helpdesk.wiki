@@ -20,7 +20,8 @@ The test environment is located in the project 'WebsiteTest' and consists of thr
 This is the test website. The URL is test.klimaathelpdesk.org
 During development we link this site to a different branch. Mainly it is linked to the Main branch of KlimaatHelpdeskInternal/website
 ### KlimaatHelpdeskDev database
-This is the postgres database that contains the SQL data for the website
+This is the postgres database that contains the SQL data for the website.
+Make sure that the database does not allow external connections, only from known sources. 
 ### S3 storage
 This website is linked to the Shared service minio-server. It uses the bucket 'testfiles'
 
@@ -31,6 +32,7 @@ This is the production website. The URL is www2.klimaathelpdesk.org. After migra
 It is linked to the Production branch of KlimaatHelpdeskInternal/website
 ### klimaathelpdeskprod database
 This is the postgres database that contains the SQL data for the website
+Make sure that the database does not allow external connections, only from known sources. 
 ### S3 storage
 This website is linked to the Shared service minio-server. It uses the bucket 'khprod'
 ### GitLab 
