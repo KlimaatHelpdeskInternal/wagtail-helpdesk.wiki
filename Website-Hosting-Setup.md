@@ -1,27 +1,19 @@
-# Contents
 The goal of this document is to give an overview of the services and environments used to host the KlimaatHelpdesk website.
 
 ## Table of Contents
-* Service Interactions Diagram
-* Organisation-level Services
-* Development Environment
-* Testing Environment
-* Production Environment
-* Documentation
+* [Service Interactions Diagram](https://github.com/KlimaatHelpdeskInternal/website/wiki/Website-Hosting-Setup/#service-interactions-diagram)
+* [Organisation-level Services](https://github.com/KlimaatHelpdeskInternal/website/wiki/Website-Hosting-Setup/#organisation-level-services)
+* [Environments](https://github.com/KlimaatHelpdeskInternal/website/wiki/Website-Hosting-Setup/#environments)
+  * [Development Environment](https://github.com/KlimaatHelpdeskInternal/website/wiki/Website-Hosting-Setup/#development-environment)
+  * [Testing Environment](https://github.com/KlimaatHelpdeskInternal/website/wiki/Website-Hosting-Setup/#testing-environment)
+  * [Production Environment](https://github.com/KlimaatHelpdeskInternal/website/wiki/Website-Hosting-Setup/#production-environment)
+* [Documentation](https://github.com/KlimaatHelpdeskInternal/website/wiki/Website-Hosting-Setup/#documentation)
 
 ***
 
 ## Service Interactions Diagram
-Underneath an overview of the service interactions between different environments and services.
-```mermaid
-graph LR;
-subgraph Github
-Development 
-end
-subgraph Render
-Development --> Testing --> Production
-end
-```
+Underneath an overview of the service interactions between different environments and services. Note that Cloudflare and GitLab are not directly included in the development pipeline.
+<img width="1056" height="422" alt="image" src="https://github.com/user-attachments/assets/f03fb8f8-642f-4911-80d9-45eef31601a1" />
 
 ## Organisation-level Services
 * The live website is hosted on [Render.com](https://dashboard.render.com/login). 
