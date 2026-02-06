@@ -1,7 +1,6 @@
 This is the documentation website for the KlimaatHelpdesk website project.
 
-This Wiki has three categories of pages: Overviews, Policies and Processes. Some may overlap and/or be interlinked, if there is something missing from the Wiki, please do not hesitate to [contact us](https://github.com/KlimaatHelpdeskInternal/website/wiki/Home/#contact-information).
-
+This Wiki has three categories of pages: Overviews, Policies and Processes. Some may overlap and/or be interlinked, if there is something missing from the Wiki, please do not hesitate to contact us (see below).
 ### Overviews
 * [Website Hosting Setup](https://github.com/KlimaatHelpdeskInternal/website/wiki/Website-Hosting-Setup)
 * [KH Test Catalogue](https://github.com/KlimaatHelpdeskInternal/website/wiki/KlimaatHelpdesk-Test-Catalogue)
