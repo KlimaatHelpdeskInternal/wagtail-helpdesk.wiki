@@ -82,7 +82,7 @@ This catalogue documents all automated tests for klimaathelpdesk.org found in th
 | ✅ | `A-DOC-01` | Should display the uploaded test PDF file in the list | Verifies S3 Storage Write permissions (Docs) |
 | ✅ | `A-DOC-02` | Should successfully delete the uploaded test PDF file | Verifies S3 Storage Write permissions (Docs) |
 | ✅ | `A-IMG-01` | Should display the uploaded test image in the list | Verifies S3 Storage Write permissions (Images) |
-| ✅ | `A-IMG-02` | Should successfully delete the uploaded test imagee | Verifies S3 Storage Write permissions (Images) |
+| ✅ | `A-IMG-02` | Should successfully delete the uploaded test image | Verifies S3 Storage Write permissions (Images) |
 
 ---
 
