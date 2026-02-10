@@ -52,20 +52,17 @@ This catalogue documents all automated tests for klimaathelpdesk.org found in th
 ## Admin Tests
 *Tests that test views, data, and functionality that an admin or editor would interact with.*
 
-### Admin Login
-**Test location:** `tests/admin/login.spec.ts`  
-**POM**: `pages/admin/AdminLoginPage.ts` (inherits `AdminBasePage`)  
+### Admin Login and Dashboard Validation
+**Test location:** `tests/admin/login.spec.ts`   
 **Related Issue**: [#8](https://github.com/KlimaatHelpdeskInternal/klimaathelpdesk-e2e-tests/issues/8)
 
 | Status | ID | Test | Purpose |
 | --- | --- | --- | --- |
-| ✅ | `A-LGN-01` | Should navigate to /admin/ | Verifies admin URL accessibility |
-| ✅ | `A-LGN-02` | Should successfully log in | Verifies authentication system |
-| ✅ | `A-LGN-03` | Should land on admin dashboard after login | Verifies post-login redirect |
+| ✅ | `A-LGN-01` | Should successfully log in | Verifies that admin can be reached and authentication system works |
+| ✅ | `A-DSH-01` | Should show dashboard and non-zero counters for articles, images and documents | Verifies database connection |
 
 ### Admin Dashboard
-**Test location:** `Not implemented`  
-**POM**: `Not implemented`  
+**Test location:** `Not implemented`    
 **Related Issue**: [#9](https://github.com/KlimaatHelpdeskInternal/klimaathelpdesk-e2e-tests/issues/9)
 
 | Status | ID | Test | Purpose |
