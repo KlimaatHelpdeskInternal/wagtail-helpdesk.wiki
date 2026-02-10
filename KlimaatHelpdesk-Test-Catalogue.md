@@ -73,12 +73,14 @@ This catalogue documents all automated tests for klimaathelpdesk.org found in th
 | 📅 | `A-DAS-01` | Should display filled "laatste wijzigingen" table | Verifies dashboard data retrieval from database |
 
 ### Admin Content Management
-**Test location:** `Not implemented`  
+**Test location:** `admin/content-management.spec.ts`  
 **Related Issue**: [#3](https://github.com/KlimaatHelpdeskInternal/klimaathelpdesk-e2e-tests/issues/3) & [#12](https://github.com/KlimaatHelpdeskInternal/klimaathelpdesk-e2e-tests/issues/12)
 
 | Status | ID | Test | Purpose |
 | --- | --- | --- | --- |
-| 📅 | `A-COM-01` | Should update an existing "Concept" article | Verifies DB Write permissions |
+| ✅ | `A-COM-01` | Should create a concept article | Verifies DB Write permissions |
+| ✅ | `A-COM-02` | Should update the created concept article | Verifies DB Write permissions |
+| ✅ | `A-COM-03` | Should delete the updated concept article | Verifies DB Write permissions |
 | ✅ | `A-DOC-01` | Should display the uploaded test PDF file in the list | Verifies S3 Storage Write permissions (Docs) |
 | ✅ | `A-DOC-02` | Should successfully delete the uploaded test PDF file | Verifies S3 Storage Write permissions (Docs) |
 | ✅ | `A-IMG-01` | Should display the uploaded test image in the list | Verifies S3 Storage Write permissions (Images) |
