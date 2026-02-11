@@ -14,8 +14,7 @@ This catalogue documents all automated tests for klimaathelpdesk.org found in th
 *Tests that test views, data, and functionality that a consumer would interact with.*
 
 ### Homepage
-**Test location:** `tests/consumer/homepage.spec.ts`  
-**POM**: `pages/consumer/Homepage.ts`  
+**Test location:** `tests/consumer/homepage.spec.ts`   
 **Related Issue**: [#2](https://github.com/KlimaatHelpdeskInternal/klimaathelpdesk-e2e-tests/issues/2)
 
 | Status | ID | Test | Purpose |
@@ -26,20 +25,43 @@ This catalogue documents all automated tests for klimaathelpdesk.org found in th
 | ✅ | `C-HOM-04` | "Werken bij" button in footer should navigate to /vacatures/ | Verifies footer link |
 
 ### Experts Page
-**Test location:** `Not implemented`  
-**POM**: `Not implemented`  
+**Test location:** `tests/consumer/expertspage.spec.ts`  
 **Related Issue**: [#5](https://github.com/KlimaatHelpdeskInternal/klimaathelpdesk-e2e-tests/issues/5)
 
 | Status | ID | Test | Purpose |
 | --- | --- | --- | --- |
-| 📅 | `C-EXP-01` | Should display all experts | Verifies expert data retrieval |
-| 📅 | `C-EXP-02` | Expert photos should be visible | Verifies image hosting |
+| ✅ | `C-EXP-01` | Should display large number of experts (>300) | Verifies expert data retrieval |
+| ✅ | `C-EXP-02` | Expert photos count matches expert count | Verifies image consistency |
 | 📅 | `C-EXP-03` | "Bekijk vragen van..." links should link to filtered questions | Verifies navigation |
 | 📅 | `C-EXP-04` | LinkedIn URLs should be valid | Verifies external links |
 
+### Answer Page
+**Test location:** `tests/consumer/answerpage.spec.ts`  
+**Related Issue**: N/A
+
+| Status | ID | Test | Purpose |
+-- | -- | -- | --
+| ✅ | C-ANS-01 | Page should successfully load (200 OK) | Verifies page availability |
+| ✅ | C-ANS-02 | Page title should match article topic | Verifies metadata |
+| ✅ | C-ANS-03 | Content length validation | Verifies content rendering |
+| ✅ | C-ANS-04 | Author check (e.g. Wijnand Veeneman) | Verifies relation mapping |
+| ✅ | C-ANS-05 | Check sources disclosure | Verifies specific page components |
+| ✅ | C-ANS-06 | Check images presence | Verifies rich text media |
+
+### Vacatures Page
+**Test location:** `tests/consumer/vacaturespage.spec.ts`  
+**Related Issue**: N/A
+
+| Status | ID | Test | Purpose |
+-- | -- | -- | --
+| ✅ | C-VAC-01 | Page should successfully load (200 OK) | Verifies page availability |
+| ✅ | C-VAC-02 | Page title check | Verifies metadata |
+| ✅ | C-VAC-03 | Content length validation | Verifies content rendering |
+| ✅ | C-VAC-04 | Check image count | Verifies media loading |
+| ✅ | C-VAC-05 | Check specific vacancy text | Verifies static content |
+
 ### Klimaatlessnacks Page
 **Test location:** `Not implemented`  
-**POM**: `Not implemented`  
 **Related Issue**: [#6](https://github.com/KlimaatHelpdeskInternal/klimaathelpdesk-e2e-tests/issues/6)
 
 | Status | ID | Test | Purpose |
@@ -59,15 +81,7 @@ This catalogue documents all automated tests for klimaathelpdesk.org found in th
 | Status | ID | Test | Purpose |
 | --- | --- | --- | --- |
 | ✅ | `A-LGN-01` | Should successfully log in | Verifies that admin can be reached and authentication system works |
-| ✅ | `A-DSH-01` | Should show dashboard and non-zero counters for articles, images and documents | Verifies database connection |
-
-### Admin Dashboard
-**Test location:** `Not implemented`    
-**Related Issue**: [#9](https://github.com/KlimaatHelpdeskInternal/klimaathelpdesk-e2e-tests/issues/9)
-
-| Status | ID | Test | Purpose |
-| --- | --- | --- | --- |
-| 📅 | `A-DAS-01` | Should display filled "laatste wijzigingen" table | Verifies dashboard data retrieval from database |
+| ✅ | `A-DSH-01` | Should show dashboard counters | Verifies database connection |
 
 ### Admin Content Management
 **Test location:** `admin/content-management.spec.ts`  
@@ -89,8 +103,7 @@ This catalogue documents all automated tests for klimaathelpdesk.org found in th
 *Tests that test the overall connection of critical infrastructure.*
 
 ### Site-wide Assets
-**Test location:** `Not implemented`  
-**POM**: `Not implemented`  
+**Test location:** `Not implemented`   
 **Related Issue**: [#7](https://github.com/KlimaatHelpdeskInternal/klimaathelpdesk-e2e-tests/issues/7)
 
 | Status | ID | Test | Purpose |
@@ -115,7 +128,6 @@ npx playwright test tests/consumer/homepage.spec.ts
 # Adding New Tests
 1. Create GitHub ticket with acceptance criteria
 2. Create branch from ticket
-3. Create POM file in appropriate `pages/` subfolder (Ensure correct inheritance!)
 4. Create test file in appropriate `tests/` subfolder
 5. Run tests locally to verify they work
 6. Update this wiki catalogue with test details
