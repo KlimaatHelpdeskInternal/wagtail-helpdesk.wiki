@@ -1,13 +1,13 @@
 The goal of this document is to give an overview of the services and environments used to host the KlimaatHelpdesk website. 
 
 ## Table of Contents
-* [Service Interactions Diagram](https://github.com/KlimaatHelpdeskInternal/website/wiki/Website-Hosting-Setup/#service-interactions-diagram)
-* [Organisation-level Services](https://github.com/KlimaatHelpdeskInternal/website/wiki/Website-Hosting-Setup/#organisation-level-services)
-* [Environments](https://github.com/KlimaatHelpdeskInternal/website/wiki/Website-Hosting-Setup/#environments)
-  * [Development Environment](https://github.com/KlimaatHelpdeskInternal/website/wiki/Website-Hosting-Setup/#development-environment)
-  * [Testing Environment](https://github.com/KlimaatHelpdeskInternal/website/wiki/Website-Hosting-Setup/#testing-environment)
-  * [Production Environment](https://github.com/KlimaatHelpdeskInternal/website/wiki/Website-Hosting-Setup/#production-environment)
-* [Documentation](https://github.com/KlimaatHelpdeskInternal/website/wiki/Website-Hosting-Setup/#documentation)
+* [Service Interactions Diagram](https://github.com/KlimaatHelpdeskInternal/website/wiki/Overview-%E2%80%90-Website-Hosting/#service-interactions-diagram)
+* [Organisation-level Services](https://github.com/KlimaatHelpdeskInternal/website/wiki/Overview-%E2%80%90-Website-Hosting/#organisation-level-services)
+* [Environments](https://github.com/KlimaatHelpdeskInternal/website/wiki/Overview-%E2%80%90-Website-Hosting/#environments)
+  * [Development Environment](https://github.com/KlimaatHelpdeskInternal/website/wiki/Overview-%E2%80%90-Website-Hosting/#development-environment)
+  * [Testing Environment](https://github.com/KlimaatHelpdeskInternal/website/wiki/Overview-%E2%80%90-Website-Hosting/#testing-environment)
+  * [Production Environment](https://github.com/KlimaatHelpdeskInternal/website/wiki/Overview-%E2%80%90-Website-Hosting/#production-environment)
+* [Documentation](https://github.com/KlimaatHelpdeskInternal/website/wiki/Overview-%E2%80%90-Website-Hosting/#documentation)
 
 ***
 
