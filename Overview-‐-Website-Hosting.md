@@ -1,4 +1,4 @@
-The goal of this document is to give an overview of the services and environments used to host the KlimaatHelpdesk website.
+The goal of this document is to give an overview of the services and environments used to host the KlimaatHelpdesk website. 
 
 ## Table of Contents
 * [Service Interactions Diagram](https://github.com/KlimaatHelpdeskInternal/website/wiki/Website-Hosting-Setup/#service-interactions-diagram)
@@ -31,7 +31,7 @@ Active development of code takes place on Github under _KlimaatHelpdeskInternal_
 * Open issues are managed in the [Website Tickets](https://github.com/orgs/KlimaatHelpdeskInternal/projects/1) project.
 * Web-developers work on issues locally in separate branches, then make a pull request for the `website/main` branch.
 
-See [Procedures](https://github.com/KlimaatHelpdeskInternal/website/wiki/Procedures) for more details on development guidelines.
+See [Procedures](https://github.com/KlimaatHelpdeskInternal/website/wiki/Procedures) for more details on development guidelines. See [Development Setup](https://github.com/KlimaatHelpdeskInternal/website/wiki/Process-%E2%80%90-Website-Development-Setup) to create the full programming environment.
 
 ### Testing Environment
 The testing environment is hosted on _Render_ (environment named `Test`) and consists of several services:
