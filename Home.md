@@ -8,7 +8,7 @@ This Wiki has three categories of pages: Overviews, Policies and Processes. Some
 
 ### Policies
 * [Procedures](https://github.com/KlimaatHelpdeskInternal/website/wiki/Procedures)
-* [Testing and Acceptance](https://github.com/KlimaatHelpdeskInternal/website/wiki/Testing-and-acceptance)
+* [Testing and Acceptance](https://github.com/KlimaatHelpdeskInternal/website/wiki/Procedure-%E2%80%90-Testing-&-Acceptance-Criteria)
 
 ### Processes
 * [Website Development Setup](https://github.com/KlimaatHelpdeskInternal/website/wiki/Process-%E2%80%90-Website-Development-Setup)
