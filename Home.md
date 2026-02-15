@@ -2,7 +2,7 @@ This is the documentation website for the KlimaatHelpdesk website project.
 
 This Wiki has three categories of pages: Overviews, Policies and Processes. Some may overlap and/or be interlinked, if there is something missing from the Wiki, please do not hesitate to contact us (see below).
 ### Overviews
-* [Website Hosting Setup](https://github.com/KlimaatHelpdeskInternal/website/wiki/Website-Hosting-Setup)
+* [Website Hosting](https://github.com/KlimaatHelpdeskInternal/website/wiki/Overview-%E2%80%90-Website-Hosting)
 * [KH Test Catalogue](https://github.com/KlimaatHelpdeskInternal/website/wiki/KlimaatHelpdesk-Test-Catalogue)
 * [Hosting Technical Documentation](https://github.com/KlimaatHelpdeskInternal/website/wiki/Technical-documentation-of-hosting-environment)
 
@@ -11,7 +11,7 @@ This Wiki has three categories of pages: Overviews, Policies and Processes. Some
 * [Testing and Acceptance](https://github.com/KlimaatHelpdeskInternal/website/wiki/Testing-and-acceptance)
 
 ### Processes
-* [Website Development Setup](https://github.com/KlimaatHelpdeskInternal/website/wiki/Website-Development-Setup)
+* [Website Development Setup](https://github.com/KlimaatHelpdeskInternal/website/wiki/Process-%E2%80%90-Website-Development-Setup)
 * [Website to Production testing](https://github.com/KlimaatHelpdeskInternal/website/wiki/Test-to-check-before-new-website-is-allowed-to-go-in-production)
 * [FourDigits Migration](https://github.com/KlimaatHelpdeskInternal/website/wiki/Migrating-KH-Website-from-FourDigits-to-Render)
 
