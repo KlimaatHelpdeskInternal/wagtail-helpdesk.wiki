@@ -7,7 +7,7 @@ The goal of this document is to help the reader set up the local repositories to
 The following need to be installed locally:
 * Python (version `3.11` or `3.12`)
 * Postgres database
-* npm and Node.js ([Documentation](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm))
+* npm and Node.js (version `18` for webpack, [Documentation](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm))
 
 ## Table of Contents
 * [GitHub Access](https://github.com/KlimaatHelpdeskInternal/website/wiki/Website-Development-Setup#1-github-access)
@@ -41,7 +41,7 @@ For this step, it is recommended that you set up a [virtual environment](https:/
 ***
 
 ## 3. Setting up the database
-For this step, install PostGreSQL from the official website (See [Installation](https://www.postgresql.org/download/) and [Documentation](https://www.postgresql.org/docs/)).
+For this step, install PostGreSQL from the official website (See [Installation](https://www.postgresql.org/download/) and [Documentation](https://www.postgresql.org/docs/)). Activate the virtual environment before working inside it.
 1. Open `psql` by typing it into the terminal, accept it's defaults and create a password.
 2. Save the password to a textfile in an obvious location (outside of the git repository) and note it's path.
 2. Create an empty database in *psql*: `CREATE DATABASE KlimaatHelpdeskDev;`
