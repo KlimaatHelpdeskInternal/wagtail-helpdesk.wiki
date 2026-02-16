@@ -1,3 +1,30 @@
+## preparation
+* install the mc tool to manage S3 bucket. See [installation guide](https://docs.min.io/enterprise/aistor-object-store/reference/cli/?tab=quickstart-windows)
+* create config.json file for MC with an entry for KH
+`
+{
+	"version": "10",
+	"aliases": {
+		"play": {
+			"url": "https://play.min.io",
+			"accessKey": "Q3AM3UQ867SPQQA43P2F",
+			"secretKey": "zuf+tfteSlswRu7BJ86wekitnifILbZam1KYY3TG",
+			"api": "S3v4",
+			"path": "auto"
+		},
+		"kh_prod_test": {
+			"url": "https://minio-server-7ydy.onrender.com",
+			"accessKey": "FaLrQknx0r0v0tgoSOXUcZSKcPVjGfnaUxPCAE1kRhU=",
+			"secretKey": "secretKey",
+			"api": "S3v4",
+			"path": "auto"
+		}
+
+		
+	}
+}
+`
+## Migration procedure
 To migrate from FourDigits to Render we follow the following procedure
 * we inform Gerrit as the editor in Chief that we will do a migration
  * * during the migration, there will be no ability to edit answers
