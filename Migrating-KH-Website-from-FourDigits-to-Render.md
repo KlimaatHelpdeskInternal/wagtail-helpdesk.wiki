@@ -1,3 +1,6 @@
+# In this document we describe restoring data to the Render environment. 
+* These steps are performed from a local command prompt
+
 ## preparation
 * install the mc tool to manage S3 bucket. See [installation guide](https://docs.min.io/enterprise/aistor-object-store/reference/cli/?tab=quickstart-windows)
 * create config.json file for MC with an entry for KH
@@ -39,6 +42,7 @@ To migrate from FourDigits to Render we follow the following procedure
 * * Psql --host=dpg-d5ucls94tr6s73elp0pg-a.frankfurt-postgres.render.com --port=5432 --username=klimaathelpdeskprod_user --dbname=klimaathelpdeskprod --file="C:\Users\chris\Stichting Klimaathelpdesk\WebDevelopers - General\databaseBackups\klimaathelpdesk_prd_17_11_2025_datamodel_wagtail_0_7.psql"
 
 * Restore the media files to the S3 storage bucket khprod, be sure to delete all files in a bucket
+* * Run mc.exe from your local command prompt, in the folder where you installed MC.exe
 * * This removes all files from the production bucket: `mc rm --recursive --force kh_prod_test/khprod/`
 * * download and extract the media files to the **Media backup folder** in the **WebDevelopers General** section on teams
 * * This adds all files from the extracted backupfile: `mc cp --recursive "C:\Users\chris\Stichting Klimaathelpdesk\WebDevelopers - General\Media backup\klimaathelpdesk_download31012026\media_backup_FDS-4611\media" kh_prod_test/khprod `
