@@ -40,6 +40,7 @@ To migrate from FourDigits to Render we follow the following procedure
 * Restore the database backup to the database klimaathelpdeskprod, make sure the database is emptied
 * * place the received backup file in the **Media backup** folder in the **WebDevelopers General**
 * * Set PGPASSWORD=**Password KlimaatHelpdeskProd**
+* * You can find this password on [Prod database on Render](https://dashboard.render.com/d/dpg-d5ucls94tr6s73elp0pg-a)
 * * Psql --host=dpg-d5ucls94tr6s73elp0pg-a.frankfurt-postgres.render.com --port=5432 --username=klimaathelpdeskprod_user --dbname=klimaathelpdeskprod --file="C:\Users\chris\Stichting Klimaathelpdesk\WebDevelopers - General\databaseBackups\klimaathelpdesk_prd_17_11_2025_datamodel_wagtail_0_7.psql"
 
 * Restore the media files to the S3 storage bucket khprod, be sure to delete all files in a bucket
