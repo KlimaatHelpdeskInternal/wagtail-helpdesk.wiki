@@ -34,10 +34,17 @@ To migrate from FourDigits to Render we follow the following procedure
 * Ask FourDigits to create a backup of the database and send it to us
 * Ask FourDigits to create a backup of the media and send it to us
 * Restore the database backup to the database klimaathelpdeskprod, make sure the database is emptied
+* * place the received backup file in the **Media backup** folder in the **WebDevelopers General**
+* * Set PGPASSWORD=**Password KlimaatHelpdeskProd**
+* * Psql --host=dpg-d5ucls94tr6s73elp0pg-a.frankfurt-postgres.render.com --port=5432 --username=klimaathelpdeskprod_user --dbname=klimaathelpdeskprod --file="C:\Users\chris\Stichting Klimaathelpdesk\WebDevelopers - General\databaseBackups\klimaathelpdesk_prd_17_11_2025_datamodel_wagtail_0_7.psql"
+
 * Restore the media files to the S3 storage bucket khprod, be sure to delete all files in a bucket
 * * This removes all files from the production bucket: `mc rm --recursive --force kh_prod_test/khprod/`
-* * This adds all files from the extracted backupfile: `mc cp --recursive C:\Users\chris\Downloads\klimaathelpdesk_download31012026\media_backup_FDS-4611\media kh_prod_test/khprod `
-* Change the DNS record for www.klimaathelpdesk.org to a CNAME
+* * download and extract the media files to the **Media backup folder** in the **WebDevelopers General** section on teams
+* * This adds all files from the extracted backupfile: `mc cp --recursive "C:\Users\chris\Stichting Klimaathelpdesk\WebDevelopers - General\Media backup\klimaathelpdesk_download31012026\media_backup_FDS-4611" kh_prod_test/khprod `
+
+# For final production
+* Change the DNS record for www.klimaathelpdesk.org to a CNAME via the CloudFlare website 
 * Perform tests to see if everything is working
 * Restore access to users by setting the "Can access Wagtail admin" flag to true
 
