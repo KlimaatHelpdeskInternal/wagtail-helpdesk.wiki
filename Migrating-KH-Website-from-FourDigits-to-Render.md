@@ -1,5 +1,6 @@
 # In this document we describe restoring data to the Render environment. 
 * These steps are performed from a local command prompt
+* to perform these steps you do not need access to the code for KlimaatHelpdesk or Visual Studio Code, only command prompt
 
 ## preparation
 * install the mc tool to manage S3 bucket. See [installation guide](https://docs.min.io/enterprise/aistor-object-store/reference/cli/?tab=quickstart-windows). You can isntall the tool anywhere on your PC, outside the KlimaatHelpdesk project
