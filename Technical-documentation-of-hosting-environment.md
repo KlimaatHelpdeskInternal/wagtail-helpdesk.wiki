@@ -1,1 +1,0 @@
-Here we describe the technical setup of the hosting environment for KlimaatHelpdesk
