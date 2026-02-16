@@ -2,7 +2,7 @@
 * These steps are performed from a local command prompt
 
 ## preparation
-* install the mc tool to manage S3 bucket. See [installation guide](https://docs.min.io/enterprise/aistor-object-store/reference/cli/?tab=quickstart-windows)
+* install the mc tool to manage S3 bucket. See [installation guide](https://docs.min.io/enterprise/aistor-object-store/reference/cli/?tab=quickstart-windows). You can isntall the tool anywhere on your PC, outside the KlimaatHelpdesk project
 * create config.json file for MC with an entry for KH
 
 `{`
