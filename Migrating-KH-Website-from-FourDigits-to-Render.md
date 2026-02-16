@@ -23,7 +23,9 @@
 		
 	`}`
 `}`
-
+* be sure to replace **secretKey** with the value found in the render configurationo for the minio server in the environment setting **MINIO_ROOT_PASSWORD**
+* go to the **klimaathelpdeskprod** database on Render
+* * add your IP address to the **PostgreSQL Inbound IP Rules** to make sure that you get access
 ## Migration procedure
 To migrate from FourDigits to Render we follow the following procedure
 * we inform Gerrit as the editor in Chief that we will do a migration
