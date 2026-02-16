@@ -1,7 +1,7 @@
 In this document we describe restoring data to the Render environment.
 
 * These steps are performed from a local command prompt
-* You do **not** need access to the KlimaatHelpdesk code or VSCode — only terminal access
+* You do **not** need access to the KlimaatHelpdesk code or VSCod, only terminal access
 
 ---
 
@@ -140,7 +140,7 @@ psql --host=dpg-d5ucls94tr6s73elp0pg-a.frankfurt-postgres.render.com --port=5432
 
 Run `mc.exe` locally.
 
-### 1. Empty bucket (DESTRUCTIVE — double-check path)
+### 1. Empty bucket (DESTRUCTIVE! double-check path)
 
 ```
 mc rm --recursive --force kh_prod_test/khprod/media/
