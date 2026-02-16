@@ -1,6 +1,6 @@
 To migrate from FourDigits to Render we follow the following procedure
 * we inform Gerrit as the editor in Chief that we will do a migration
- * during the migration, there will be no ability to edit answers
+ * * during the migration, there will be no ability to edit answers
 * we disable the editing on the old website. We can do this by disabeling "Can access Wagtail admin" for the role WebEditor. we do this on the beginning of the migration day, to make sure there are no editors working on articles
 * Ask FourDigits to create a backup of the database and send it to us
 * Ask FourDigits to create a backup of the media and send it to us
