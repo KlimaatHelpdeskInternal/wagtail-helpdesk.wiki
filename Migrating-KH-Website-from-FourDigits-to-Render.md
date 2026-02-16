@@ -7,27 +7,27 @@
 * create config.json file for MC with an entry for KH
 
 ```
-`{`
+{`
 	`"version": "10",`
-	`"aliases": {`
-		`"play": {`
+	`"aliases": {
+		`"play": {
 			`"url": "https://play.min.io",`
 			`"accessKey": "Q3AM3UQ867SPQQA43P2F",`
 			`"secretKey": "zuf+tfteSlswRu7BJ86wekitnifILbZam1KYY3TG",`
 			`"api": "S3v4",`
 			`"path": "auto"`
-		`},`
-		`"kh_prod_test": {`
+		},
+		`"kh_prod_test": {
 			`"url": "https://minio-server-7ydy.onrender.com",`
 			`"accessKey": "FaLrQknx0r0v0tgoSOXUcZSKcPVjGfnaUxPCAE1kRhU=",`
 			`"secretKey": "secretKey",`
 			`"api": "S3v4",`
 			`"path": "auto"`
-		`}`
+		}
 
 		
-	`}`
-`}`
+	}
+}
 ```
 * be sure to replace **secretKey** with the value found in the render configurationo for the minio server in the environment setting **MINIO_ROOT_PASSWORD**
 * * You can find this password on [Minio environment keys in Render](https://dashboard.render.com/web/srv-d5n3o7t6ubrc73ajguc0/env)
