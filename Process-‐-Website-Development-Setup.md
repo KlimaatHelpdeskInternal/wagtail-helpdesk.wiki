@@ -5,9 +5,9 @@ The goal of this document is to help the reader set up the local repositories to
 
 ## Requirements
 The following need to be installed locally:
-* Python (version `3.11` or `3.12`)
-* Postgres database
-* npm and Node.js (version `18` for webpack, [Documentation](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm))
+* Python `3.11` or `3.12`
+* PostGreSQL `15.10-2`
+* npm, Node.js `18` for webpack
 
 ## Table of Contents
 * [GitHub Access](https://github.com/KlimaatHelpdeskInternal/website/wiki/Website-Development-Setup#1-github-access)
