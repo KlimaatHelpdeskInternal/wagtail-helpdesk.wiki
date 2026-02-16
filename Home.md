@@ -1,6 +1,7 @@
-This is the documentation website for the KlimaatHelpdesk website project.
+This is the documentation website for the KlimaatHelpdesk website project. If there is something missing from the Wiki, please do not hesitate to contact us (see below). Please note that it is still under heavy development.
 
-This Wiki has three categories of pages: Overviews, Procedures and Processes. Some may overlap and/or be interlinked, if there is something missing from the Wiki, please do not hesitate to contact us (see below).
+## Wiki Contents
+This Wiki has three categories of pages: Overviews, Procedures and Processes. 
 ### Overviews
 * [Website Hosting](https://github.com/KlimaatHelpdeskInternal/website/wiki/Overview-%E2%80%90-Website-Hosting)
 * [KH Test Catalogue](https://github.com/KlimaatHelpdeskInternal/website/wiki/Overview-%E2%80%90-Test-Catalogue)
@@ -11,6 +12,12 @@ This Wiki has three categories of pages: Overviews, Procedures and Processes. So
 ### Processes
 * [Website Development Setup](https://github.com/KlimaatHelpdeskInternal/website/wiki/Process-%E2%80%90-Website-Development-Setup)
 * [FourDigits Migration](https://github.com/KlimaatHelpdeskInternal/website/wiki/Process-%E2%80%90-FourDigits-to-Render-Migration)
+
+## Web Development Tool Use
+The KlimaatHelpdesk organisation has two main software products, the **KlimaatCasino Game** and the **[KlimaatHelpdesk Website](https://github.com/KlimaatHelpdeskInternal/website/wiki/Overview-%E2%80%90-Website-Hosting)**. For the development of both, we use the following tools:
+* [Website technical tickets](https://github.com/orgs/KlimaatHelpdeskInternal/projects/1/views/1), a kanban board to work on technical issues and features.
+* OneNote, for ongoing projects and issues.
+* Teams, to communicate within the team, meet monthly, and save KH documents.
 
 ## Contact Information
 For issues with the running website please contact the KlimaatHelpdesk Maintenance team:
