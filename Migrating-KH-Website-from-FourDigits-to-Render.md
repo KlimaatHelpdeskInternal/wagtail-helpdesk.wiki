@@ -30,7 +30,7 @@
 `}`
 ```
 * be sure to replace **secretKey** with the value found in the render configurationo for the minio server in the environment setting **MINIO_ROOT_PASSWORD**
-* * You can find this password on [Minio environment keys in Render](iwhxd9+wzaZ4Wvr7PR8YySJv2sTG6VJROOSu05TtDKw=)
+* * You can find this password on [Minio environment keys in Render](https://dashboard.render.com/web/srv-d5n3o7t6ubrc73ajguc0/env)
 
 * go to the **klimaathelpdeskprod** database on Render
 * * add your IP address to the **PostgreSQL Inbound IP Rules** to make sure that you get access
