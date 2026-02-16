@@ -6,6 +6,7 @@
 * install the mc tool to manage S3 bucket. See [installation guide](https://docs.min.io/enterprise/aistor-object-store/reference/cli/?tab=quickstart-windows). You can isntall the tool anywhere on your PC, outside the KlimaatHelpdesk project
 * create config.json file for MC with an entry for KH
 
+```
 `{`
 	`"version": "10",`
 	`"aliases": {`
@@ -27,6 +28,7 @@
 		
 	`}`
 `}`
+```
 * be sure to replace **secretKey** with the value found in the render configurationo for the minio server in the environment setting **MINIO_ROOT_PASSWORD**
 * go to the **klimaathelpdeskprod** database on Render
 * * add your IP address to the **PostgreSQL Inbound IP Rules** to make sure that you get access
@@ -40,7 +42,6 @@ To migrate from FourDigits to Render we follow the following procedure
 * Restore the database backup to the database klimaathelpdeskprod, make sure the database is emptied
 * * place the received backup file in the **Media backup** folder in the **WebDevelopers General**
 * * Set PGPASSWORD=**Password KlimaatHelpdeskProd**
-* * You can find this password on [Prod database on Render](https://dashboard.render.com/d/dpg-d5ucls94tr6s73elp0pg-a)
 * * Psql --host=dpg-d5ucls94tr6s73elp0pg-a.frankfurt-postgres.render.com --port=5432 --username=klimaathelpdeskprod_user --dbname=klimaathelpdeskprod --file="C:\Users\chris\Stichting Klimaathelpdesk\WebDevelopers - General\databaseBackups\klimaathelpdesk_prd_17_11_2025_datamodel_wagtail_0_7.psql"
 
 * Restore the media files to the S3 storage bucket khprod, be sure to delete all files in a bucket
