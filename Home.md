@@ -1,13 +1,12 @@
 This is the documentation website for the KlimaatHelpdesk website project.
 
-This Wiki has three categories of pages: Overviews, Policies and Processes. Some may overlap and/or be interlinked, if there is something missing from the Wiki, please do not hesitate to contact us (see below).
+This Wiki has three categories of pages: Overviews, Procedures and Processes. Some may overlap and/or be interlinked, if there is something missing from the Wiki, please do not hesitate to contact us (see below).
 ### Overviews
 * [Website Hosting](https://github.com/KlimaatHelpdeskInternal/website/wiki/Overview-%E2%80%90-Website-Hosting)
 * [KH Test Catalogue](https://github.com/KlimaatHelpdeskInternal/website/wiki/KlimaatHelpdesk-Test-Catalogue)
 * [Hosting Technical Documentation](https://github.com/KlimaatHelpdeskInternal/website/wiki/Technical-documentation-of-hosting-environment)
 
-### Policies
-* [Procedures](https://github.com/KlimaatHelpdeskInternal/website/wiki/Procedures)
+### Procedures
 * [Testing and Acceptance](https://github.com/KlimaatHelpdeskInternal/website/wiki/Procedure-%E2%80%90-Testing-&-Acceptance-Criteria)
 
 ### Processes
