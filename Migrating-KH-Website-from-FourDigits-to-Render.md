@@ -41,7 +41,8 @@ To migrate from FourDigits to Render we follow the following procedure
 * Restore the media files to the S3 storage bucket khprod, be sure to delete all files in a bucket
 * * This removes all files from the production bucket: `mc rm --recursive --force kh_prod_test/khprod/`
 * * download and extract the media files to the **Media backup folder** in the **WebDevelopers General** section on teams
-* * This adds all files from the extracted backupfile: `mc cp --recursive "C:\Users\chris\Stichting Klimaathelpdesk\WebDevelopers - General\Media backup\klimaathelpdesk_download31012026\media_backup_FDS-4611" kh_prod_test/khprod `
+* * This adds all files from the extracted backupfile: `mc cp --recursive "C:\Users\chris\Stichting Klimaathelpdesk\WebDevelopers - General\Media backup\klimaathelpdesk_download31012026\media_backup_FDS-4611\media" kh_prod_test/khprod `
+* * Be sure to restore the folder containing **documents** and **images** folder
 
 # For final production
 * Change the DNS record for www.klimaathelpdesk.org to a CNAME via the CloudFlare website 
