@@ -20,7 +20,7 @@ You can install it anywhere on your PC, outside the KlimaatHelpdesk project.
 
 Create a `config.json` file for MC:
 
-```
+```json
 {
   "version": "10",
   "aliases": {
