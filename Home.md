@@ -12,12 +12,14 @@ This Wiki has three categories of pages: Overviews, Procedures and Processes.
 ### Processes
 * [Website Development Setup](https://github.com/KlimaatHelpdeskInternal/website/wiki/Process-%E2%80%90-Website-Development-Setup)
 * [FourDigits Migration](https://github.com/KlimaatHelpdeskInternal/website/wiki/Process-%E2%80%90-FourDigits-to-Render-Migration)
+* [WebDev Lifecycle Management](https://github.com/KlimaatHelpdeskInternal/website/wiki/Process-%E2%80%90-Lifecycle-Management)
 
 ## Web Development Tool Use
 The KlimaatHelpdesk organisation has two main software products, the **KlimaatCasino Game** and the **[KlimaatHelpdesk Website](https://github.com/KlimaatHelpdeskInternal/website/wiki/Overview-%E2%80%90-Website-Hosting)**. For the development of both, we use the following tools:
 * [Website technical tickets](https://github.com/orgs/KlimaatHelpdeskInternal/projects/1/views/1), a kanban board to work on technical issues and features.
 * OneNote, for ongoing projects and issues.
 * Teams, to communicate within the team, meet monthly, and save KH documents.
+* Trello, to handle internal tickets and recurring tasks.
 
 ## Contact Information
 For issues with the running website please contact the KlimaatHelpdesk Maintenance team:
@@ -32,4 +34,4 @@ For issues with the content of the general web pages contact the WebContent team
 * Chris Vrolijk
 * Sophie Versteeg
 
-For issues with the GitHub Wiki, contact Jelle de Bruijn
+For issues with the GitHub Wiki, contact [Jelle de Bruijn](mailto:jelle@bytemapsconsulting.nl)
