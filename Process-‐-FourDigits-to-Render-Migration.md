@@ -178,7 +178,8 @@ images/
 
 1. Change DNS record for `www.klimaathelpdesk.org` to CNAME via Cloudflare
 2. Test the website thoroughly
-3. Restore editor access:
+3. Check for questions that were asked during the migration on via [the old website](https://klimaathelpdesk.prd.fourdigits.dev)
+4. Restore editor access:
 
    * enable **Can access Wagtail admin**
 
