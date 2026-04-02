@@ -78,14 +78,9 @@ MEDIA_ROOT=[path to the media folder from step 4.1]
 
 WAGTAILADMIN_BASE_URL=https://klimaathelpdesk.tst.fourdigits.dev
 ```
-3. Navigate to `settings/development.py` and add the following lines of code to the 2nd row if this is not done yet (*03/02/2026*):
-```
-from dotenv import load_dotenv
-load_dotenv()
-```
 ***
 
-In *klimaat-helpdesk*, activate the virtual environment and run with `python manage.py runserver`. Go to [http://127.0.0.1:8000/](http://127.0.0.1:8000/ 
+In *wagtail-helpdesk*, activate the virtual environment and run with `python manage.py runserver`. Go to [http://127.0.0.1:8000/](http://127.0.0.1:8000/ 
 ), you should see the following:
 
 <img width="1278" height="1032" alt="GetImage" src="https://github.com/user-attachments/assets/4564078c-be5b-4aa2-80c1-683ed718cf6d" />
