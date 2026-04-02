@@ -30,24 +30,24 @@ For the setup, we install two repositories: **website** and **wagtail-helpdesk**
 ## 2. Setting up repositories
 For this step, it is recommended that you set up a [virtual environment](https://docs.python.org/3/tutorial/venv.html) for the project. Install Python `3.11` or `3.12` [here](https://www.python.org/downloads/), then build the virtual environment (`psycopg2-binary` is not yet supported in `3.13` and `3.14`).
 1. Navigate to the virtual environment and `Scripts/activate` to activate it.
-2. Clone the website repository
-`git clone https://github.com/KlimaatHelpdeskInternal/website.git klimaat-helpdesk` 
-3. Then do the same for the wagtail repository: `git clone https://github.com/KlimaatHelpdeskInternal/wagtail-helpdesk.git wagtail-helpdesk`
-4. Navigate to *klimaat-helpdesk* and install the requirements with `pip install -r requirements.txt`
-5. Navigate to *wagtail-helpdesk* to make wagtail editable: `py -m pip install --editable wagtail-helpdesk`
+2. Clone the wagtail-helpdesk repository
+`git clone https://github.com/KlimaatHelpdeskInternal/wagtail-helpdesk.git wagtail-helpdesk`
+4. Navigate to *wagtail-helpdesk* and install the requirements with `pip install -r requirements/development.txt`
+
 
 *Note: make sure the git repository is inside the virtual environment, not the other way around! This way the env docs are not accidentally pushed to remote.*
 
 ***
 
-## 3. Setting up the database
+## 3. Setting up the database, only necessary if you do not yet have a database
 For this step, install PostGreSQL from the official website (See [Installation](https://www.postgresql.org/download/) and [Documentation](https://www.postgresql.org/docs/)). Activate the virtual environment before working inside it.
 1. Open `psql` by typing it into the terminal, accept it's defaults and create a password.
 2. Save the password to a textfile in an obvious location (outside of the git repository) and note it's path.
-2. Create an empty database in *psql*: `CREATE DATABASE KlimaatHelpdeskDev;`
-3. Create a local *superuser* in the repository: `py manage.py createsuperuser`
+3. Create an empty database in *psql*: `CREATE DATABASE KlimaatHelpdeskDev;`
 4. Download the database file from `\Stichting Klimaathelpdesk\WebDevelopers - General\databaseBackups\backup_KlimaatHelpdeskDevLaptopChris18032025.bak` and note it's path.
 5. Restore the file into the empty database *KlimaatHelpdeskDev*: `pg_restore -U postgres -d KlimaatHelpdeskDev --clean --if-exists --verbose "[path to .bak file]"`
+6. If you need an admin account for wagtail: Create a local *superuser* in the repository: `py manage.py createsuperuser`
+
 
 ***
 
