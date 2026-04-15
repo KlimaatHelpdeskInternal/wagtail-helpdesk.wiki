@@ -5,6 +5,7 @@ This Wiki has three categories of pages: Overviews, Procedures and Processes.
 ### Overviews
 * [Website Hosting](https://github.com/KlimaatHelpdeskInternal/website/wiki/Overview-%E2%80%90-Website-Hosting)
 * [KH Test Catalogue](https://github.com/KlimaatHelpdeskInternal/website/wiki/Overview-%E2%80%90-Test-Catalogue)
+* [Project Delta](https://github.com/KlimaatHelpdeskInternal/website/wiki/Overview-%E2%80%90-Project-Delta)
 
 ### Procedures
 * [Testing and Acceptance](https://github.com/KlimaatHelpdeskInternal/website/wiki/Procedure-%E2%80%90-Testing-&-Acceptance-Criteria)
@@ -13,6 +14,7 @@ This Wiki has three categories of pages: Overviews, Procedures and Processes.
 * [Website Development Setup](https://github.com/KlimaatHelpdeskInternal/website/wiki/Process-%E2%80%90-Website-Development-Setup)
 * [FourDigits Migration](https://github.com/KlimaatHelpdeskInternal/website/wiki/Process-%E2%80%90-FourDigits-to-Render-Migration)
 * [WebDev Lifecycle Management](https://github.com/KlimaatHelpdeskInternal/website/wiki/Process-%E2%80%90-Lifecycle-Management)
+* [Delta Setup & Usage](https://github.com/KlimaatHelpdeskInternal/website/wiki/Process-%E2%80%90-Delta-Setup-&-Usage)
 
 ## Web Development Tool Use
 The KlimaatHelpdesk organisation has two main software products, the **KlimaatCasino Game** and the **[KlimaatHelpdesk Website](https://github.com/KlimaatHelpdeskInternal/website/wiki/Overview-%E2%80%90-Website-Hosting)**. For the development of both, we use the following tools:
