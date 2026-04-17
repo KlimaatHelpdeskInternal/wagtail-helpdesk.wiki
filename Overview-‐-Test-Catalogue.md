@@ -14,7 +14,7 @@ This catalogue documents all automated tests for klimaathelpdesk.org found in th
 *Tests that test views, data, and functionality that a consumer would interact with.*
 
 ### Homepage
-**Test location:** `tests/consumer/homepage.spec.ts`   
+**Test location:** `tests/website/consumer/homepage.spec.ts`   
 **Related Issue**: [#2](https://github.com/KlimaatHelpdeskInternal/klimaathelpdesk-e2e-tests/issues/2)
 
 | Status | ID | Test | Purpose |
@@ -25,18 +25,20 @@ This catalogue documents all automated tests for klimaathelpdesk.org found in th
 | ✅ | `C-HOM-04` | "Werken bij" button in footer should navigate to /vacatures/ | Verifies footer link |
 
 ### Experts Page
-**Test location:** `tests/consumer/expertspage.spec.ts`  
+**Test location:** `tests/website/consumer/expertspage.spec.ts`  
 **Related Issue**: [#5](https://github.com/KlimaatHelpdeskInternal/klimaathelpdesk-e2e-tests/issues/5)
 
 | Status | ID | Test | Purpose |
 | --- | --- | --- | --- |
-| ✅ | `C-EXP-01` | Should display large number of experts (>300) | Verifies expert data retrieval |
-| ✅ | `C-EXP-02` | Expert photos count matches expert count | Verifies image consistency |
-| 📅 | `C-EXP-03` | "Bekijk vragen van..." links should link to filtered questions | Verifies navigation |
-| 📅 | `C-EXP-04` | LinkedIn URLs should be valid | Verifies external links |
+| ✅ | `C-EXP-01` | Page should successfully load (200 OK) | Verifies page availability |
+| ✅ | `C-EXP-02` | Page title should be KlimaatHelpdesk | Verifies page metadata |
+| ✅ | `C-EXP-03` | HTML content length should be greater than 100 | Verifies content rendering |
+| ✅ | `C-EXP-04` | First page should render exactly one full page of experts | Verifies pagination config (PAGE_SIZE = 25) |
+| ✅ | `C-EXP-05` | Every visible expert should have an image | Verifies image consistency |
+| ✅ | `C-EXP-06` | Pagination should be visible and have multiple pages | Verifies paginated list behaviour |
 
 ### Answer Page
-**Test location:** `tests/consumer/answerpage.spec.ts`  
+**Test location:** `tests/website/consumer/answerpage.spec.ts`  
 **Related Issue**: N/A
 
 | Status | ID | Test | Purpose |
@@ -48,8 +50,25 @@ This catalogue documents all automated tests for klimaathelpdesk.org found in th
 | ✅ | C-ANS-05 | Check sources disclosure | Verifies specific page components |
 | ✅ | C-ANS-06 | Check images presence | Verifies rich text media |
 
+### Answer Origin Page
+**Test location:** `tests/website/consumer/answerorigin.spec.ts`  
+**Related Issue**: N/A
+
+Validates a specific article's source links and external URL behaviour. C-ANS-06 through C-ANS-08 are gated behind the `TICKET9` branch flag.
+
+| Status | ID | Test | Purpose |
+| --- | --- | --- | --- |
+| ✅ | `C-ANS-01` | Page should successfully load (200 OK) | Verifies page availability |
+| ✅ | `C-ANS-02` | Page title should match article topic | Verifies metadata |
+| ✅ | `C-ANS-03` | HTML content length should be greater than 100 | Verifies content rendering |
+| ✅ | `C-ANS-04` | First author should be Daan van Herpen | Verifies relation mapping |
+| ✅ | `C-ANS-05` | Check for 44 sources | Verifies source list rendering |
+| ✅ | `C-ANS-06` | Source 7 contains correct link and text | Verifies source link content (TICKET9) |
+| ✅ | `C-ANS-07` | Source 7 opens in a new tab | Verifies `target="_blank"` attribute (TICKET9) |
+| ✅ | `C-ANS-08` | Source 7 link returns HTTP 200 | Verifies external URL availability (TICKET9) |
+
 ### Vacatures Page
-**Test location:** `tests/consumer/vacaturespage.spec.ts`  
+**Test location:** `tests/website/consumer/vacaturespage.spec.ts`  
 **Related Issue**: N/A
 
 | Status | ID | Test | Purpose |
@@ -75,7 +94,7 @@ This catalogue documents all automated tests for klimaathelpdesk.org found in th
 *Tests that test views, data, and functionality that an admin or editor would interact with.*
 
 ### Admin Login and Dashboard Validation
-**Test location:** `tests/admin/login.spec.ts`   
+**Test location:** `tests/website/admin/login.spec.ts`   
 **Related Issue**: [#8](https://github.com/KlimaatHelpdeskInternal/klimaathelpdesk-e2e-tests/issues/8)
 
 | Status | ID | Test | Purpose |
@@ -84,7 +103,7 @@ This catalogue documents all automated tests for klimaathelpdesk.org found in th
 | ✅ | `A-DSH-01` | Should show dashboard counters | Verifies database connection |
 
 ### Admin Content Management
-**Test location:** `admin/content-management.spec.ts`  
+**Test location:** `tests/website/admin/content-management.spec.ts`  
 **Related Issue**: [#3](https://github.com/KlimaatHelpdeskInternal/klimaathelpdesk-e2e-tests/issues/3) & [#12](https://github.com/KlimaatHelpdeskInternal/klimaathelpdesk-e2e-tests/issues/12)
 
 | Status | ID | Test | Purpose |
@@ -116,23 +135,68 @@ This catalogue documents all automated tests for klimaathelpdesk.org found in th
 
 ---
 
+## ClimateGame Tests
+*Tests that test views, data, and functionality of the KlimaatCasino ClimateGame.*
+
+### Teacher Lobby Creation
+**Test location:** `tests/climateGame/teacher.spec.ts`  
+**Related Issue**: N/A
+
+| Status | ID | Test | Purpose |
+| --- | --- | --- | --- |
+| ✅ | `CG-TCL-01` | Lobby waiting screen should be visible in iframe | Verifies game session initialisation |
+| ✅ | `CG-TCL-02` | URL should include docent room ID | Verifies teacher routing |
+
+### Question View
+**Test location:** `tests/climateGame/teacher.spec.ts`  
+**Related Issue**: N/A
+
+| Status | ID | Test | Purpose |
+| --- | --- | --- | --- |
+| ✅ | `CG-QV-01` | Student sees a non-empty question | Verifies question delivery to students |
+| ✅ | `CG-QV-02` | Student sees answer options with letter prefixes | Verifies answer rendering |
+
+### Teacher End Question
+**Test location:** `tests/climateGame/teacher.spec.ts`  
+**Related Issue**: N/A
+
+| Status | ID | Test | Purpose |
+| --- | --- | --- | --- |
+| ✅ | `CG-TEQ-01` | Student sees answer reveal (YouTube player or flashing answers) | Verifies answer reveal behaviour |
+
+### New Question Set
+**Test location:** `tests/climateGame/teacher.spec.ts`  
+**Related Issue**: N/A
+
+| Status | ID | Test | Purpose |
+| --- | --- | --- | --- |
+| ✅ | `CG-NQS-01` | Submitting without a name keeps you on the same page | Verifies form validation |
+| ✅ | `CG-NQS-03` | Lobby waiting screen is visible in iframe with new set | Verifies lobby creation with custom set |
+
+### Game Loop
+**Test location:** `tests/climateGame/teacher.spec.ts`  
+**Related Issue**: N/A
+
+| Status | ID | Test | Purpose |
+| --- | --- | --- | --- |
+| ✅ | `CG-GL-01` | At least one round was played | Verifies game loop executes |
+| ✅ | `CG-GL-02` | Game must end within MAX_ROUNDS | Verifies game termination |
+| ✅ | `CG-GL-03` | All students see end-game screen with score | Verifies end state delivery |
+| ✅ | `CG-GL-04` | Score order: PERFECT > CAUTIOUS > FAILING | Verifies scoring logic correctness |
+
+---
+
 # Running Tests
 ```bash
-# Run all tests using delta, against two environments defined in delta.config.json
-delta
+# Run the full comparison suite across two environments (see Process: Delta Setup & Usage)
+pdelta delta.config.klimaathelpdesk.json
 
-# Run specific test file, this uses local settings found in your playwright.config.ts
-npx playwright test tests/consumer/homepage.spec.ts
+# Run a specific test file using local Playwright settings
+npx playwright test tests/website/consumer/homepage.spec.ts
 ```
 
 # Adding New Tests
-1. Create GitHub ticket with acceptance criteria
-2. Create branch from ticket
-4. Create test file in appropriate `tests/` subfolder
-5. Run tests locally to verify they work
-6. Update this wiki catalogue with test details
-7. Create a pull request for your branch for code review
-8. After merge, update ticket status to "completed"
+For the full workflow for writing and adding new tests, see [Process - Delta Setup & Usage](process-delta-setup-and-usage.md).
 
 ## Test ID naming convention
 Test IDs are made up of three parts. Generally speaking, test IDs use the following naming convention:
