@@ -1,7 +1,7 @@
 This is the documentation website for the KlimaatHelpdesk website project. If there is something missing from the Wiki, please do not hesitate to contact us (see below). Please note that it is still under heavy development.
 
 ## Wiki Contents
-This Wiki has three categories of pages: Overviews, Procedures and Processes. 
+This Wiki has four categories of pages: Overviews, Procedures, Processes and References
 ### Overviews
 * [Website Hosting](https://github.com/KlimaatHelpdeskInternal/website/wiki/Overview-%E2%80%90-Website-Hosting)
 * [KH Test Catalogue](https://github.com/KlimaatHelpdeskInternal/website/wiki/Overview-%E2%80%90-Test-Catalogue)
