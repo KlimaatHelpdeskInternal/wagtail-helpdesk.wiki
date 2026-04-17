@@ -2,7 +2,7 @@ This document is meant for the setting of standards concerning KH website develo
 
 ## Good Practices
 For good testing practices, look at the following:
-* The [E2E Architecture](https://github.com/KlimaatHelpdeskInternal/website/wiki/Process-%E2%80%90-Delta-Setup-&-Usage#writing-tests) principles mainly for Playwright testing.
+* The [E2E Architecture](https://github.com/KlimaatHelpdeskInternal/website/wiki/Process-%E2%80%90-Delta-Setup-&-Usage#writing-tests) principles mainly for Klimaathelpdesk specific E2E Playwright tests. Also check out the official [Playwright best practices.](https://playwright.dev/docs/best-practices)
 * Pytest [Good Integration Practices](https://docs.pytest.org/en/7.1.x/explanation/goodpractices.html#)
 * These general [Good Practices](https://orchestrator.dev/blog/2024-12-21-python-testing-best-practices/) with pytest examples
 
