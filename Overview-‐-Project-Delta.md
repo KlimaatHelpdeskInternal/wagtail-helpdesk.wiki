@@ -325,3 +325,64 @@ When two screenshots have different dimensions (e.g. a page renders taller on on
 
 ## ClimateGame suite cannot run in CI
 `delta.config.climategame.json` compares the live test environment against `http://127.0.0.1:8000` (a local Django server). This is useful for local development but means the ClimateGame suite cannot run in CI without significant reconfiguration. A CI-compatible setup would require a second remote environment (e.g. staging vs. production).
+
+# Future Development
+These are architectural questions and unresolved tensions that came up during the internship but were not acted on. They are not bugs or tickets. They are things the next developer should think through before making decisions in these areas.
+
+---
+
+## 1. Where should the E2E tests live?
+
+The tests currently live in a separate repo (`klimaathelpdesk-e2e-tests`). This made sense during development, but long-term it creates friction: every website change requires a separate repo update, and there is no enforced connection between a website commit and the tests that cover it.
+
+The more natural home for the tests is alongside the website source code, in the main KlimaatHelpdesk repo. This would make it straightforward to run tests as part of the website's own CI pipeline and keep tests in sync with the code they cover.
+
+This is a bigger structural decision that involves Chris and whoever maintains the website repo. It should be discussed before any CI work is started.
+
+---
+
+## 2. How Delta should be triggered
+
+Delta compares two live environments. The meaningful moment to run it is right after a new website deploy. The website is hosted on Render. I think the right setup is:
+
+- A Delta run is triggered automatically whenever a new version of the website is deployed
+- Render supports outbound webhooks on deploy completion, which could fire a GitHub Actions `workflow_dispatch` or `repository_dispatch` to kick off the run
+
+The specifics depend on what Render exposes and what the website's deployment pipeline looks like. This needs to be investigated with Chris before any CI work begins.
+
+---
+
+## 3. Delta's decoupled architecture creates a CI complexity
+
+Delta does not bundle its own Playwright. By design, it uses the Playwright installation from the test repo (`klimaathelpdesk-e2e-tests`). This is called the "orchestrator model": Delta is the conductor, the test repo provides the instruments.
+
+In a local setup this works via `npm link`. The link was a developer convenience that lets you type `pdelta` anywhere on your machine. In a GitHub Action you do not need that. The runner can simply check out both repos into separate directories and invoke Delta directly:
+
+```
+node /path/to/project-delta/index.js delta.config.klimaathelpdesk.json
+```
+
+This means a CI job needs to check out both repos, run `npm install` in each, install Playwright browsers from the e2e-tests directory, and then call Delta. More steps than a single-repo workflow, but straightforward. If the tests ever move into the website repo (see concern 1), this becomes simpler, but the two-install requirement does not go away entirely since project-delta remains a separate repo.
+
+---
+
+## 4. The ClimateGame suite cannot run in CI as-is
+
+`delta.config.climategame.json` compares the live ClimateGame test environment against `http://127.0.0.1:8000`, a locally running Django server. There is no way to run this in CI without either:
+
+- A second remote ClimateGame environment (e.g. staging vs. production), which requires infrastructure changes
+- Spinning up a Django server as part of the CI job, which adds significant complexity
+
+For the foreseeable future, the ClimateGame suite is a local-only tool. Any CI work should scope to the website suite only (`delta.config.klimaathelpdesk.json`).
+
+---
+
+## 5. How to handle the report output after a CI run
+
+After a Delta run, the output folder (`deltaTestResults/`) contains the PDF report, the diff JSON, and all screenshots. On a local machine these are just files. In CI they disappear when the runner finishes.
+
+Short-term: upload the whole folder as a GitHub Actions artifact (easy, free, expires after 30 days).
+
+Long-term: host the screenshots somewhere persistent and link them from the PDF. See GitHub issue [#82](https://github.com/KlimaatHelpdeskInternal/project-delta/issues/82) for the proposed approach. This is what makes the report genuinely useful to a stakeholder who receives it days after the run.
+
+The email delivery question is downstream of this. You need to decide where the report lives before deciding how to send it. See GitHub issue [#83](https://github.com/KlimaatHelpdeskInternal/project-delta/issues/83).
