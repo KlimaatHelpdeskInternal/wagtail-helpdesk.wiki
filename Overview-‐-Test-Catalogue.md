@@ -208,4 +208,4 @@ Putting all the parts together in the order `part1-part2-part3` gives you the fu
 > Example: `A-COM-02` stands for Category: Admin - Page: Content Management - Second test in the testset
 
 # Test Architecture
-Information about the test architecture can be found in the [klimaathelpdesk-e2e-tests repository](https://github.com/KlimaatHelpdeskInternal/klimaathelpdesk-e2e-tests/blob/main/docs/test-architecture.md)
+For test structure, the `collectData` contract, and the full workflow for writing new tests, see [Process: Delta Setup & Usage](https://github.com/KlimaatHelpdeskInternal/website/wiki/Process-%E2%80%90-Delta-Setup-&-Usage).
