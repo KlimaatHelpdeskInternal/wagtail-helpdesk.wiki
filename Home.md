@@ -16,6 +16,9 @@ This Wiki has three categories of pages: Overviews, Procedures and Processes.
 * [WebDev Lifecycle Management](https://github.com/KlimaatHelpdeskInternal/website/wiki/Process-%E2%80%90-Lifecycle-Management)
 * [Delta Setup & Usage](https://github.com/KlimaatHelpdeskInternal/website/wiki/Process-%E2%80%90-Delta-Setup-&-Usage)
 
+### Reference
+* [E2E Tests Reference](https://github.com/KlimaatHelpdeskInternal/website/wiki/Reference-%E2%80%90-E2E-Tests)
+
 ## Web Development Tool Use
 The KlimaatHelpdesk organisation has two main software products, the **KlimaatCasino Game** and the **[KlimaatHelpdesk Website](https://github.com/KlimaatHelpdeskInternal/website/wiki/Overview-%E2%80%90-Website-Hosting)**. For the development of both, we use the following tools:
 * [Website technical tickets](https://github.com/orgs/KlimaatHelpdeskInternal/projects/1/views/1), a kanban board to work on technical issues and features.
