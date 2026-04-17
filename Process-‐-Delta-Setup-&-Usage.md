@@ -187,7 +187,7 @@ After a run, open the timestamped folder inside `deltaTestResults/`. The key fil
 | `snapshots/` | Deduplicated HTML, cookies, headers, CSS/JS, and screenshots. |
 | `failedTestScreenshots/` | Visual evidence for failed assertions, organised by page, environment, and test ID. |
 
-If a diff is expected and should not count as a failure, add it to `accepted.json`. See [Overview: Project Delta](overview-project-delta.md#suppressing-known-differences) for the format.
+If a diff is expected and should not count as a failure, add it to `accepted.json`. See [Overview: Project Delta](https://github.com/KlimaatHelpdeskInternal/website/wiki/Overview-%E2%80%90-Project-Delta#suppressing-known-differences) for the format.
 
 ---
 
