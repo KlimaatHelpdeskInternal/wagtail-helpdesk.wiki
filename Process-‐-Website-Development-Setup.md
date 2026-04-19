@@ -5,12 +5,12 @@ The goal of this document is to help the reader set up the local repositories to
 
 ## Requirements
 The following need to be installed locally:
-* Python `3.11` or `3.12`
+* Python `3.12`
 * PostGreSQL `15.10-2`
 * npm, Node.js `18` for webpack
 
 ## Table of Contents
-* [GitHub Access](https://github.com/KlimaatHelpdeskInternal/website/wiki/Website-Development-Setup#1-github-access)
+* [GitHub Access](https://github.com/KlimaatHelpdeskInternal/website/wiki/Process-%E2%80%90-Website-Development-Setup#1-github-access)
 * [Setting up Repositories](https://github.com/KlimaatHelpdeskInternal/website/wiki/Website-Development-Setup#2-setting-up-repositories)
 * [Setting up the database](https://github.com/KlimaatHelpdeskInternal/website/wiki/Website-Development-Setup#3-setting-up-the-database)
 * [Download media & install Webpack](https://github.com/KlimaatHelpdeskInternal/website/wiki/Website-Development-Setup#4-download-media--install-webpack)
@@ -39,7 +39,9 @@ For this step, it is recommended that you set up a [virtual environment](https:/
 
 ***
 
-## 3. Setting up the database, only necessary if you do not yet have a database
+## 3. Setting up the database
+> If you have a local database, continue to step 4
+
 For this step, install PostGreSQL from the official website (See [Installation](https://www.postgresql.org/download/) and [Documentation](https://www.postgresql.org/docs/)). Activate the virtual environment before working inside it.
 1. Open `psql` by typing it into the terminal, accept it's defaults and create a password.
 2. Save the password to a textfile in an obvious location (outside of the git repository) and note it's path.
