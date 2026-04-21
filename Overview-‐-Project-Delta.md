@@ -1,12 +1,19 @@
-# What is Delta?
-
 Project Delta is a lightweight CLI orchestrator and comparison engine for the KlimaatHelpdesk E2E testing suite. It runs Playwright tests across two environments simultaneously, compares the results, and compiles the differences into a PDF report for stakeholders.
 
 Delta is **not** part of the test repositories. It lives in its own repository and is linked into a test repository via `npm link`. This keeps it decoupled: Delta uses the target repository's own Playwright installation rather than bundling its own.
 
 ---
+## Table of Contents
+* [Pipeline Architecture](https://github.com/KlimaatHelpdeskInternal/wagtail-helpdesk/wiki/Overview-%E2%80%90-Project-Delta#pipeline-architecture)
+* [Playwright Integration](https://github.com/KlimaatHelpdeskInternal/wagtail-helpdesk/wiki/Overview-%E2%80%90-Project-Delta#playwright-integration)
+* [CLI Commands](https://github.com/KlimaatHelpdeskInternal/wagtail-helpdesk/wiki/Overview-%E2%80%90-Project-Delta#cli-commands)
+* [Configuration Reference](https://github.com/KlimaatHelpdeskInternal/wagtail-helpdesk/wiki/Overview-%E2%80%90-Project-Delta#configuration-reference)
+* [Suppressing Known Differences](https://github.com/KlimaatHelpdeskInternal/wagtail-helpdesk/wiki/Overview-%E2%80%90-Project-Delta#suppressing-known-differences)
+* [Output Structure](https://github.com/KlimaatHelpdeskInternal/wagtail-helpdesk/wiki/Overview-%E2%80%90-Project-Delta#output-structure)
+* [Known Limitations](https://github.com/KlimaatHelpdeskInternal/wagtail-helpdesk/wiki/Overview-%E2%80%90-Project-Delta#known-limitations)
+* [Future Development Considerations](https://github.com/KlimaatHelpdeskInternal/wagtail-helpdesk/wiki/Overview-%E2%80%90-Project-Delta#future-development-considerations)
 
-# Pipeline Architecture
+## Pipeline Architecture
 
 A full Delta run executes four stages in sequence:
 
@@ -17,7 +24,7 @@ A full Delta run executes four stages in sequence:
 
 ---
 
-# Playwright Integration
+## Playwright Integration
 
 Delta integrates with Playwright through `playwright.config.ts` in the test repository. This file is the boundary between the two projects - Delta sets environment variables before spawning the Playwright process, and `playwright.config.ts` reads them to configure the run dynamically.
 
@@ -37,7 +44,7 @@ What `playwright.config.ts` does with these:
 
 ---
 
-# CLI Commands
+## CLI Commands
 
 Run `pdelta` from the root of your test repository. You must always pass a config file explicitly - running bare `pdelta` looks for `delta.config.json` in the current directory, which does not exist in this repo and will error.
 
@@ -53,7 +60,7 @@ Run `pdelta` from the root of your test repository. You must always pass a confi
 
 ---
 
-# Configuration Reference
+## Configuration Reference
 
 Delta is driven by a config file in the root of your test repository. A repository can have multiple config files - one per test suite or environment pair. Pass the filename explicitly when running Delta:
 
@@ -64,7 +71,7 @@ pdelta delta.config.climategame.json
 
 This is how the `klimaathelpdesk-e2e-tests` repo is set up: one config for the website suite (production vs. test) and one for the ClimateGame suite (test vs. local Django server).
 
-## Example
+### Example
 
 ```json
 {
@@ -95,7 +102,7 @@ This is how the `klimaathelpdesk-e2e-tests` repo is set up: one config for the w
 }
 ```
 
-## Fields
+### Fields
 
 | Field | Required | Description |
 | :--- | :--- | :--- |
@@ -111,7 +118,7 @@ This is how the `klimaathelpdesk-e2e-tests` repo is set up: one config for the w
 
 ---
 
-# Suppressing Known Differences
+## Suppressing Known Differences
 
 Some diff results are expected and intentional. For example, a feature deployed to test but not yet to production, or a CSS change that is intentionally different between environments. Rather than ignoring these diffs or drowning report readers in false positives, Delta supports an `accepted.json` whitelist.
 
@@ -121,7 +128,7 @@ Entries are scoped to one or both environments in the run. An entry only fires w
 
 At the end of every run, Delta checks whether each accepted entry that was applicable to the current run actually matched something. If an applicable entry matched nothing, it prints a stale warning to the console, meaning the underlying difference has likely been fixed and the entry should be removed. Entries scoped to a `baseUrl` not involved in the current run are silently skipped and never considered stale.
 
-## Finding values to accept
+### Finding values to accept
 
 After a testrun, open `diff-report.json` in the timestamped output folder. Find any entry with `"status": "changed"` - these are the diffs you can accept. The values you need for `accepted.json` are all in that file.
 
@@ -158,7 +165,7 @@ A good `contains` value here would be `"Pagina's"` - specific enough to identify
 
 For a diff with multiple segments, check each segment separately and write one entry per segment that needs covering.
 
-## Diff-segment matching
+### Diff-segment matching
 
 Delta splits each file diff into individual diff segments at `@@` boundaries - the same blocks you see in a standard unified diff. Each segment covers one contiguous region of changes plus a few lines of context on either side.
 
@@ -169,7 +176,7 @@ Acceptance happens at the segment level:
 
 This means you can have a file with two changed regions and accept only one of them - the diff will stay orange until you have an entry covering both. A single entry is enough if all changed regions contain the same substring.
 
-## File format
+### File format
 
 ```json
 {
@@ -198,7 +205,7 @@ This means you can have a file with two changed regions and accept only one of t
 
 This example has two entries for the same page because the diff has two segments: one where test adds pagination navigation, and one where production has expert cards that test does not show on page 1. Both segments must be covered for the diff to be accepted.
 
-## Structure
+### Structure
 
 The file has three levels of grouping:
 
@@ -206,7 +213,7 @@ The file has three levels of grouping:
 2. **`pages`** - an object keyed by exact page name (the test suite title).
 3. **Entry array** - the list of accepted diff rules for that environment and page combination.
 
-## Entry field reference
+### Entry field reference
 
 | Field | Required | Description |
 | :--- | :--- | :--- |
@@ -215,7 +222,7 @@ The file has three levels of grouping:
 | `filename` | Yes | Exact filename of the asset to match (e.g. `"document.html"`, `"main.css"`). Supported extensions: `.html`, `.css`. |
 | `contains` | Yes | A substring that must appear in the changed lines (`+`/`-`) of a segment for that segment to be accepted. Matching is case-sensitive. |
 
-## Shared assets
+### Shared assets
 
 CSS files that appear on multiple pages are diffed once globally and stored under `sharedAssets` in the diff report. Because these diffs have no page or snapshot context, the standard `environments` structure cannot target them.
 
@@ -249,7 +256,7 @@ Use a top-level `sharedAssets` array for these entries. Entries here have no `ba
 
 Segment-level matching works identically to page entries. Stale warnings are printed for unmatched shared entries at the end of the run.
 
-## Shared asset entry field reference
+### Shared asset entry field reference
 
 | Field | Required | Description |
 | :--- | :--- | :--- |
@@ -257,7 +264,7 @@ Segment-level matching works identically to page entries. Stale warnings are pri
 | `filename` | Yes | Exact filename of the shared asset (e.g. `"main.css"`). Supported extensions: `.css`. |
 | `contains` | Yes | A substring that must appear in the changed lines (`+`/`-`) of a segment for that segment to be accepted. |
 
-## Stale entry warnings
+### Stale entry warnings
 
 If an accepted entry matches nothing during a run, Delta prints:
 ```
@@ -269,13 +276,13 @@ WARNING: Shared accepted entry "..." (filename: ...) matched no diffs - stale or
 ```
 Stale entries do not cause the run to fail. They are a signal to review and clean up your `accepted.json`.
 
-## Report appearance
+### Report appearance
 
 Accepted diffs appear in the PDF report with a green **Accepted** badge, keeping the report clean while still being transparent about what was knowingly suppressed.
 
 ---
 
-# Output Structure
+## Output Structure
 
 After a run, artifacts are written to a timestamped folder inside `outputDir`:
 
@@ -293,7 +300,7 @@ deltaTestResults/
 
 After each run, Delta removes any empty temporary folders Playwright created during the run (Playwright creates these regardless of whether traces or videos were actually generated). Only the folders listed above are preserved.
 
-## Diff status values in the PDF
+### Diff status values in the PDF
 
 Each page in the PDF report carries a diff status badge. The possible values are:
 
@@ -306,32 +313,32 @@ Each page in the PDF report carries a diff status badge. The possible values are
 
 ---
 
-# Known Limitations
+## Known Limitations
 
 ## Database synchronisation
 Delta compares two live environments at the same point in time. It has no knowledge of underlying databases. If the two environments run on different data, Delta will report differences caused by data drift, not code changes. For a meaningful comparison, both environments should be seeded from the same database snapshot.
 
-## Visual diff threshold is not configurable
+### Visual diff threshold is not configurable
 
 Screenshot comparison uses pixelmatch with a fixed threshold of `0.1`. This was not scientifically tuned - it has worked well in practice for this project. A higher value ignores more subtle pixel differences; a lower value makes comparison more sensitive. If you find Delta is either missing real visual regressions or flagging too much noise, this is the value to adjust in `src/comparator.js` (`compareScreenshots`).
 
-## `--last-failed` is not available after a Delta run
+### `--last-failed` is not available after a Delta run
 
 Delta removes Playwright's `.last-run.json` as part of its post-run cleanup. Running `npx playwright test --last-failed` after a Delta run will fail because Playwright has no record of which tests failed.
 
-## Screenshot dimension mismatches are padded before comparison
+### Screenshot dimension mismatches are padded before comparison
 
 When two screenshots have different dimensions (e.g. a page renders taller on one environment due to content differences), Delta pads the smaller image with a white background to match the larger before running pixelmatch. The diff still proceeds and a mismatch percentage is reported. However, the diff image is intentionally suppressed in the PDF for these cases - a padded diff image would be misleading rather than informative, so only the mismatch percentage is shown. If you see a mismatch percentage but no diff image, a dimension mismatch is the likely cause. Consistent false positives along the bottom edge of a screenshot diff are another indicator.
 
-## ClimateGame suite cannot run in CI
+### ClimateGame suite cannot run in CI
 `delta.config.climategame.json` compares the live test environment against `http://127.0.0.1:8000` (a local Django server). This is useful for local development but means the ClimateGame suite cannot run in CI without significant reconfiguration. A CI-compatible setup would require a second remote environment (e.g. staging vs. production).
-
-# Future Development
-These are architectural questions and unresolved tensions that came up during the internship but were not acted on. They are not bugs or tickets. They are things the next developer should think through before making decisions in these areas.
 
 ---
 
-## 1. Where should the E2E tests live?
+## Future Development Considerations
+These are architectural questions and unresolved tensions that came up during the internship but were not acted on. They are not bugs or tickets. They are things the next developer should think through before making decisions in these areas.
+
+### 1. Where should the E2E tests live?
 
 The tests currently live in a separate repo (`klimaathelpdesk-e2e-tests`). This made sense during development, but long-term it creates friction: every website change requires a separate repo update, and there is no enforced connection between a website commit and the tests that cover it.
 
@@ -339,9 +346,7 @@ The more natural home for the tests is alongside the website source code, in the
 
 This is a bigger structural decision that involves Chris and whoever maintains the website repo. It should be discussed before any CI work is started.
 
----
-
-## 2. How Delta should be triggered
+### 2. How Delta should be triggered
 
 Delta compares two live environments. The meaningful moment to run it is right after a new website deploy. The website is hosted on Render. I think the right setup is:
 
@@ -350,9 +355,7 @@ Delta compares two live environments. The meaningful moment to run it is right a
 
 The specifics depend on what Render exposes and what the website's deployment pipeline looks like. This needs to be investigated with Chris before any CI work begins.
 
----
-
-## 3. Delta's decoupled architecture creates a CI complexity
+### 3. Delta's decoupled architecture creates a CI complexity
 
 Delta does not bundle its own Playwright. By design, it uses the Playwright installation from the test repo (`klimaathelpdesk-e2e-tests`). This is called the "orchestrator model": Delta is the conductor, the test repo provides the instruments.
 
@@ -364,9 +367,7 @@ node /path/to/project-delta/index.js delta.config.klimaathelpdesk.json
 
 This means a CI job needs to check out both repos, run `npm install` in each, install Playwright browsers from the e2e-tests directory, and then call Delta. More steps than a single-repo workflow, but straightforward. If the tests ever move into the website repo (see concern 1), this becomes simpler, but the two-install requirement does not go away entirely since project-delta remains a separate repo.
 
----
-
-## 4. The ClimateGame suite cannot run in CI as-is
+### 4. The ClimateGame suite cannot run in CI as-is
 
 `delta.config.climategame.json` compares the live ClimateGame test environment against `http://127.0.0.1:8000`, a locally running Django server. There is no way to run this in CI without either:
 
@@ -375,9 +376,7 @@ This means a CI job needs to check out both repos, run `npm install` in each, in
 
 For the foreseeable future, the ClimateGame suite is a local-only tool. Any CI work should scope to the website suite only (`delta.config.klimaathelpdesk.json`).
 
----
-
-## 5. How to handle the report output after a CI run
+### 5. How to handle the report output after a CI run
 
 After a Delta run, the output folder (`deltaTestResults/`) contains the PDF report, the diff JSON, and all screenshots. On a local machine these are just files. In CI they disappear when the runner finishes.
 
