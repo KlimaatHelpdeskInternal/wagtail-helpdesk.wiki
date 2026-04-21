@@ -1,6 +1,6 @@
 # Reference: E2E Tests
 
-Quick-reference material for writing and maintaining tests in `klimaathelpdesk-e2e-tests`. For setup and running instructions, see [Process: Delta Setup & Usage](https://github.com/KlimaatHelpdeskInternal/website/wiki/Process-%E2%80%90-Delta-Setup-&-Usage#process-delta-setup--usage).
+Quick-reference material for writing and maintaining tests in `klimaathelpdesk-e2e-tests`. For setup and running instructions, see [Process: Delta Setup & Usage](https://github.com/KlimaatHelpdeskInternal/wagtail-helpdesk/wiki/Process-%E2%80%90-Delta-Setup-&-Usage).
 
 ---
 
