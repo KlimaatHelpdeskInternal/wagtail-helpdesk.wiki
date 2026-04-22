@@ -3,19 +3,19 @@ The goal of this document is to help the reader set up the local repositories to
 ## Table of Contents
 * [Requirements](https://github.com/KlimaatHelpdeskInternal/wagtail-helpdesk/wiki/Process-%E2%80%90-Website-Development-Setup#requirements)
 * [Setup](https://github.com/KlimaatHelpdeskInternal/wagtail-helpdesk/wiki/Process-%E2%80%90-Website-Development-Setup#setup)
-    * [GitHub Access](https://github.com/KlimaatHelpdeskInternal/website/wiki/Process-%E2%80%90-Website-Development-Setup#1-github-access)
-    * [Setting up Repositories](https://github.com/KlimaatHelpdeskInternal/website/wiki/Website-Development-Setup#2-setting-up-repositories)
-    * [Setting up the database](https://github.com/KlimaatHelpdeskInternal/website/wiki/Website-Development-Setup#3-setting-up-the-database)
-    * [Download media & install Webpack](https://github.com/KlimaatHelpdeskInternal/website/wiki/Website-Development-Setup#4-download-media--install-webpack)
-    * [Add the local development variables](https://github.com/KlimaatHelpdeskInternal/website/wiki/Website-Development-Setup#5-add-the-local-development-variables)
+    * [1. GitHub Access](https://github.com/KlimaatHelpdeskInternal/website/wiki/Process-%E2%80%90-Website-Development-Setup#1-github-access)
+    * [2. Setting up Repositories](https://github.com/KlimaatHelpdeskInternal/website/wiki/Website-Development-Setup#2-setting-up-repositories)
+    * [3. Setting up the database](https://github.com/KlimaatHelpdeskInternal/website/wiki/Website-Development-Setup#3-setting-up-the-database)
+    * [4. Download media & install Webpack](https://github.com/KlimaatHelpdeskInternal/website/wiki/Website-Development-Setup#4-download-media--install-webpack)
+    * [5. Add the local development variables](https://github.com/KlimaatHelpdeskInternal/website/wiki/Website-Development-Setup#5-add-the-local-development-variables)
 * [Documentation](https://github.com/KlimaatHelpdeskInternal/website/wiki/_new#documentation)
 
 
 ## Requirements
 The following need to be installed locally:
-* Python `3.12`
-* PostGreSQL `15.10-2`
-* npm, Node.js `18` for webpack
+* Python v`3.12`
+* PostGreSQL v`15.10-2`
+* npm, Node.js v`18` for webpack
 
 
 ---
@@ -29,7 +29,7 @@ For the setup, we install two repositories: **website** and **wagtail-helpdesk**
 ***
 
 ### 2. Setting up repositories
-For this step, it is recommended that you set up a [virtual environment](https://docs.python.org/3/tutorial/venv.html) for the project. Install Python `3.11` or `3.12` [here](https://www.python.org/downloads/), then build the virtual environment (`psycopg2-binary` is not yet supported in `3.13` and `3.14`).
+For this step, it is recommended that you set up a [virtual environment](https://docs.python.org/3/tutorial/venv.html) for the project. Install Python `3.12` [here](https://www.python.org/downloads/), then build the virtual environment (`psycopg2-binary` is not yet supported in `3.13` and `3.14`).
 1. Navigate to the virtual environment and `Scripts/activate` to activate it.
 2. Clone the wagtail-helpdesk repository
 `git clone https://github.com/KlimaatHelpdeskInternal/wagtail-helpdesk.git wagtail-helpdesk`
