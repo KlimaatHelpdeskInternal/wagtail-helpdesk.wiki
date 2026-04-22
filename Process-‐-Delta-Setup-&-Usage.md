@@ -1,8 +1,8 @@
 The Delta tool orchestrates the E2E test repositories to run against a chosen set of environments to check for errors.
 
 ## Table of Contents
-* Requirements
-* Installation
+* [Requirements](https://github.com/KlimaatHelpdeskInternal/wagtail-helpdesk/wiki/Process-%E2%80%90-Delta-Setup-&-Usage#requirements)
+* [Installation](https://github.com/KlimaatHelpdeskInternal/wagtail-helpdesk/wiki/Process-%E2%80%90-Delta-Setup-&-Usage#installation)
 * [Linking to a Test Repository](https://github.com/KlimaatHelpdeskInternal/wagtail-helpdesk/wiki/Process-%E2%80%90-Delta-Setup-&-Usage#linking-to-a-test-repository)
 * [Running the KlimaatHelpdesk Suite](https://github.com/KlimaatHelpdeskInternal/wagtail-helpdesk/wiki/Process-%E2%80%90-Delta-Setup-&-Usage#running-the-klimaathelpdesk-suite)
 * [Running the ClimateGame Suite](https://github.com/KlimaatHelpdeskInternal/wagtail-helpdesk/wiki/Process-%E2%80%90-Delta-Setup-&-Usage#running-the-climategame-suite)
