@@ -1,10 +1,10 @@
-# Reference: E2E Tests
-
 Quick-reference material for writing and maintaining tests in `klimaathelpdesk-e2e-tests`. For setup and running instructions, see [Process: Delta Setup & Usage](https://github.com/KlimaatHelpdeskInternal/wagtail-helpdesk/wiki/Process-%E2%80%90-Delta-Setup-&-Usage).
 
+## Table of Contents
+* Adding New Branch Flags
+* Removing Branch Flags
+* Configuration Files
 ---
-
-# Branch Flags
 
 Branch flags allow you to run specific test steps only on certain environments. Use them when a feature is deployed to `test.klimaathelpdesk.org` but not yet live on production - wrap the environment-specific assertions so they only fire where the feature is active.
 
@@ -44,9 +44,13 @@ test('Example feature test', async ({ page }, testInfo) => {
 
 `isFeatureActive` reads the hostname of the currently running Playwright project and checks whether your flag appears in the array for that hostname in the merged branch config. It returns `false` for any hostname where the flag is absent, so the guarded step is silently skipped on those environments.
 
+---
+
 ## Removing a flag
 
 When a feature ships to all environments, remove the `if (isFeatureActive(...))` guard from the test and remove the flag name from all entries in `branch-flags.json`. Do not leave dead flags in the JSON - they accumulate and make the file harder to read.
+
+---
 
 ## Configuration files
 
