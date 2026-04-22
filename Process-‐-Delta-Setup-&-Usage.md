@@ -1,5 +1,3 @@
-# Process: Delta Setup & Usage
-
 ## Requirements
 
 Before setting up Delta, ensure the following are installed on your machine:
