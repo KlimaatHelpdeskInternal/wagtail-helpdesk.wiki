@@ -1,3 +1,19 @@
+The Delta tool orchestrates the E2E test repositories to run against a chosen set of environments to check for errors.
+
+## Table of Contents
+* Requirements
+* Installation
+* [Linking to a Test Repository](https://github.com/KlimaatHelpdeskInternal/wagtail-helpdesk/wiki/Process-%E2%80%90-Delta-Setup-&-Usage#linking-to-a-test-repository)
+* [Running the KlimaatHelpdesk Suite](https://github.com/KlimaatHelpdeskInternal/wagtail-helpdesk/wiki/Process-%E2%80%90-Delta-Setup-&-Usage#running-the-klimaathelpdesk-suite)
+* [Running the ClimateGame Suite](https://github.com/KlimaatHelpdeskInternal/wagtail-helpdesk/wiki/Process-%E2%80%90-Delta-Setup-&-Usage#running-the-climategame-suite)
+* [Writing Tests](https://github.com/KlimaatHelpdeskInternal/wagtail-helpdesk/wiki/Process-%E2%80%90-Delta-Setup-&-Usage#writing-tests)
+* [Running Tests Without Delta](https://github.com/KlimaatHelpdeskInternal/wagtail-helpdesk/wiki/Process-%E2%80%90-Delta-Setup-&-Usage#running-tests-without-delta)
+* [Reading the Output](https://github.com/KlimaatHelpdeskInternal/wagtail-helpdesk/wiki/Process-%E2%80%90-Delta-Setup-&-Usage#reading-the-output)
+* [PDF Customization / Live Preview](https://github.com/KlimaatHelpdeskInternal/wagtail-helpdesk/wiki/Process-%E2%80%90-Delta-Setup-&-Usage#pdf-customization--live-preview)
+* [Troubleshooting](https://github.com/KlimaatHelpdeskInternal/wagtail-helpdesk/wiki/Process-%E2%80%90-Delta-Setup-&-Usage#troubleshooting)
+
+---
+
 ## Requirements
 
 Before setting up Delta, ensure the following are installed on your machine:
