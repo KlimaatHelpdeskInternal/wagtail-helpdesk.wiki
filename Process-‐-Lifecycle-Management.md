@@ -3,7 +3,7 @@ This document contains the processes describing vital lifecycle processes for th
 ## Table of Contents
 * [GitLab Token Rotation](https://github.com/KlimaatHelpdeskInternal/website/wiki/Process-%E2%80%90-Lifecycle-Management#gitlab-token-rotation)
 * [Wagtail Component checks](https://github.com/KlimaatHelpdeskInternal/website/Process-%E2%80%90-Lifecycle-Management/wiki#wagtail-component-checks)
-* [GitHub Wiki checks](https://github.com/KlimaatHelpdeskInternal/website/wiki/Process-%E2%80%90-Lifecycle-Management/#github-wiki-checks)
+* [GitHub Wiki checks](https://github.com/KlimaatHelpdeskInternal/wagtail-helpdesk/wiki/Process-%E2%80%90-Lifecycle-Management#github-wiki-checks)
 
 ## GitLab Token Rotation
 The GitLab authentication token has a lifecycle of 365 days, thus needs to be refreshed once a year. This is vital to keep the integration with GitLab for the website. In-depth process documentation will soon follow.
