@@ -1,14 +1,14 @@
 Quick-reference material for writing and maintaining tests in `klimaathelpdesk-e2e-tests`. For setup and running instructions, see [Process: Delta Setup & Usage](https://github.com/KlimaatHelpdeskInternal/wagtail-helpdesk/wiki/Process-%E2%80%90-Delta-Setup-&-Usage).
 
 ## Table of Contents
-* Adding New Branch Flags
-* Removing Branch Flags
-* Configuration Files
+* [Adding New Branch Flags](https://github.com/KlimaatHelpdeskInternal/wagtail-helpdesk/wiki/Procedure-%E2%80%90-E2E-Tests#adding-new-branch-flags)
+* [Removing Branch Flags](https://github.com/KlimaatHelpdeskInternal/wagtail-helpdesk/wiki/Procedure-%E2%80%90-E2E-Tests#removing-branch-flags)
+* [Configuration Files](https://github.com/KlimaatHelpdeskInternal/wagtail-helpdesk/wiki/Procedure-%E2%80%90-E2E-Tests#configuration-files)
 ---
 
 Branch flags allow you to run specific test steps only on certain environments. Use them when a feature is deployed to `test.klimaathelpdesk.org` but not yet live on production - wrap the environment-specific assertions so they only fire where the feature is active.
 
-## Adding a new branch flag
+## Adding New Branch Flags
 
 There are two steps. Both are required - missing either one means the flag either never fires or fires everywhere.
 
@@ -52,7 +52,7 @@ When a feature ships to all environments, remove the `if (isFeatureActive(...))`
 
 ---
 
-## Configuration files
+## Configuration Files
 
 The active flags for each environment are determined by the `baseURL` hostname of the running project.
 
