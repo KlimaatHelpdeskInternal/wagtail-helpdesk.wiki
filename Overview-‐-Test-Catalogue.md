@@ -1,8 +1,15 @@
 This catalogue documents all automated tests for klimaathelpdesk.org found in the [Klimaathelpdesk-e2e-tests](https://github.com/KlimaatHelpdeskInternal/klimaathelpdesk-e2e-tests) repository.
 
-# Test Catalogue
+## Table of Contents
+* [Test Catalogue](https://github.com/KlimaatHelpdeskInternal/wagtail-helpdesk/wiki/Overview-%E2%80%90-Test-Catalogue#test-catalogue)
+* [Running Tests](https://github.com/KlimaatHelpdeskInternal/wagtail-helpdesk/wiki/Overview-%E2%80%90-Test-Catalogue#running-tests)
+* [Adding New Tests](https://github.com/KlimaatHelpdeskInternal/wagtail-helpdesk/wiki/Overview-%E2%80%90-Test-Catalogue#adding-new-tests)
+* [Test Architecture](https://github.com/KlimaatHelpdeskInternal/wagtail-helpdesk/wiki/Overview-%E2%80%90-Test-Catalogue#test-architecture)
 
-## Status Legend
+---
+
+## Test Catalogue
+### Status Legend
 | Icon | Status | Description |
 | --- | --- | --- |
 | ✅ | **Active** | Test is implemented and passing |
@@ -10,10 +17,10 @@ This catalogue documents all automated tests for klimaathelpdesk.org found in th
 | 📅 | **Planned** | Ticket exists, pending implementation |
 | ❌ | **Failing** | Test exists but requires maintenance |
 
-## Consumer Tests
+### Consumer Tests
 *Tests that test views, data, and functionality that a consumer would interact with.*
 
-### Homepage
+#### Homepage
 **Test location:** `tests/website/consumer/homepage.spec.ts`   
 **Related Issue**: [#2](https://github.com/KlimaatHelpdeskInternal/klimaathelpdesk-e2e-tests/issues/2)
 
@@ -24,7 +31,7 @@ This catalogue documents all automated tests for klimaathelpdesk.org found in th
 | ✅ | `C-HOM-03` | Should show "Stel je vraag" button | Verifies CTA visibility |
 | ✅ | `C-HOM-04` | "Werken bij" button in footer should navigate to /vacatures/ | Verifies footer link |
 
-### Experts Page
+#### Experts Page
 **Test location:** `tests/website/consumer/expertspage.spec.ts`  
 **Related Issue**: [#5](https://github.com/KlimaatHelpdeskInternal/klimaathelpdesk-e2e-tests/issues/5)
 
@@ -37,7 +44,7 @@ This catalogue documents all automated tests for klimaathelpdesk.org found in th
 | ✅ | `C-EXP-05` | Every visible expert should have an image | Verifies image consistency |
 | ✅ | `C-EXP-06` | Pagination should be visible and have multiple pages | Verifies paginated list behaviour |
 
-### Answer Page
+#### Answer Page
 **Test location:** `tests/website/consumer/answerpage.spec.ts`  
 **Related Issue**: N/A
 
@@ -50,7 +57,7 @@ This catalogue documents all automated tests for klimaathelpdesk.org found in th
 | ✅ | C-ANS-05 | Check sources disclosure | Verifies specific page components |
 | ✅ | C-ANS-06 | Check images presence | Verifies rich text media |
 
-### Answer Origin Page
+#### Answer Origin Page
 **Test location:** `tests/website/consumer/answerorigin.spec.ts`  
 **Related Issue**: N/A
 
@@ -67,7 +74,7 @@ Validates a specific article's source links and external URL behaviour. C-ANS-06
 | ✅ | `C-ANS-07` | Source 7 opens in a new tab | Verifies `target="_blank"` attribute (TICKET9) |
 | ✅ | `C-ANS-08` | Source 7 link returns HTTP 200 | Verifies external URL availability (TICKET9) |
 
-### Vacatures Page
+#### Vacatures Page
 **Test location:** `tests/website/consumer/vacaturespage.spec.ts`  
 **Related Issue**: N/A
 
@@ -79,7 +86,7 @@ Validates a specific article's source links and external URL behaviour. C-ANS-06
 | ✅ | C-VAC-04 | Check image count | Verifies media loading |
 | ✅ | C-VAC-05 | Check specific vacancy text | Verifies static content |
 
-### Klimaatlessnacks Page
+#### Klimaatlessnacks Page
 **Test location:** `Not implemented`  
 **Related Issue**: [#6](https://github.com/KlimaatHelpdeskInternal/klimaathelpdesk-e2e-tests/issues/6)
 
@@ -88,9 +95,7 @@ Validates a specific article's source links and external URL behaviour. C-ANS-06
 | 📅 | `C-KLS-01` | Should navigate to `/klimaatlessnacks/` > "aardrijkskunde" > "Globalisering" | Verifies page accessibility |
 | 📅 | `C-KLS-02` | Should download `AK-V-6-1-Globalisering.pdf` | Verifies document download functionality |
 
----
-
-## Admin Tests
+### Admin Tests
 *Tests that test views, data, and functionality that an admin or editor would interact with.*
 
 ### Admin Login and Dashboard Validation
@@ -116,12 +121,10 @@ Validates a specific article's source links and external URL behaviour. C-ANS-06
 | ✅ | `A-IMG-01` | Should display the uploaded test image in the list | Verifies S3 Storage Write permissions (Images) |
 | ✅ | `A-IMG-02` | Should successfully delete the uploaded test image | Verifies S3 Storage Write permissions (Images) |
 
----
-
-## Infrastructure Tests
+### Infrastructure Tests
 *Tests that test the overall connection of critical infrastructure.*
 
-### Site-wide Assets
+#### Site-wide Assets
 **Test location:** `Not implemented`   
 **Related Issue**: [#7](https://github.com/KlimaatHelpdeskInternal/klimaathelpdesk-e2e-tests/issues/7)
 
@@ -133,12 +136,10 @@ Validates a specific article's source links and external URL behaviour. C-ANS-06
 | 📅 | `I-SWA-04` | All dependencies should return HTTP 2xx | Verifies CDN/external resources |
 | 📅 | `I-SWA-05` | JavaScript should execute correctly | Verifies client-side functionality |
 
----
-
-## ClimateGame Tests
+### ClimateGame Tests
 *Tests that test views, data, and functionality of the KlimaatCasino ClimateGame.*
 
-### Teacher Lobby Creation
+#### Teacher Lobby Creation
 **Test location:** `tests/climateGame/teacher.spec.ts`  
 **Related Issue**: N/A
 
@@ -147,7 +148,7 @@ Validates a specific article's source links and external URL behaviour. C-ANS-06
 | ✅ | `CG-TCL-01` | Lobby waiting screen should be visible in iframe | Verifies game session initialisation |
 | ✅ | `CG-TCL-02` | URL should include docent room ID | Verifies teacher routing |
 
-### Question View
+#### Question View
 **Test location:** `tests/climateGame/teacher.spec.ts`  
 **Related Issue**: N/A
 
@@ -156,7 +157,7 @@ Validates a specific article's source links and external URL behaviour. C-ANS-06
 | ✅ | `CG-QV-01` | Student sees a non-empty question | Verifies question delivery to students |
 | ✅ | `CG-QV-02` | Student sees answer options with letter prefixes | Verifies answer rendering |
 
-### Teacher End Question
+#### Teacher End Question
 **Test location:** `tests/climateGame/teacher.spec.ts`  
 **Related Issue**: N/A
 
@@ -164,7 +165,7 @@ Validates a specific article's source links and external URL behaviour. C-ANS-06
 | --- | --- | --- | --- |
 | ✅ | `CG-TEQ-01` | Student sees answer reveal (YouTube player or flashing answers) | Verifies answer reveal behaviour |
 
-### New Question Set
+#### New Question Set
 **Test location:** `tests/climateGame/teacher.spec.ts`  
 **Related Issue**: N/A
 
@@ -173,7 +174,7 @@ Validates a specific article's source links and external URL behaviour. C-ANS-06
 | ✅ | `CG-NQS-01` | Submitting without a name keeps you on the same page | Verifies form validation |
 | ✅ | `CG-NQS-03` | Lobby waiting screen is visible in iframe with new set | Verifies lobby creation with custom set |
 
-### Game Loop
+#### Game Loop
 **Test location:** `tests/climateGame/teacher.spec.ts`  
 **Related Issue**: N/A
 
@@ -186,7 +187,7 @@ Validates a specific article's source links and external URL behaviour. C-ANS-06
 
 ---
 
-# Running Tests
+## Running Tests
 ```bash
 # Run the full comparison suite across two environments (see Process: Delta Setup & Usage)
 pdelta delta.config.klimaathelpdesk.json
@@ -194,11 +195,12 @@ pdelta delta.config.klimaathelpdesk.json
 # Run a specific test file using local Playwright settings
 npx playwright test tests/website/consumer/homepage.spec.ts
 ```
+---
 
-# Adding New Tests
-For the full workflow for writing and adding new tests, see [Process - Delta Setup & Usage](process-delta-setup-and-usage.md).
+## Adding New Tests
+For the full workflow for writing and adding new tests, see [Process - Delta Setup & Usage](https://github.com/KlimaatHelpdeskInternal/wagtail-helpdesk/wiki/Process-%E2%80%90-Delta-Setup-&-Usage).
 
-## Test ID naming convention
+### Test ID naming convention
 Test IDs are made up of three parts. Generally speaking, test IDs use the following naming convention:
 1. **Category (1 letter)**: `C` (Consumer), `A` (Admin) and `I` (Infrastructure).
 2. **Page (3 letters)**: Abbreviation based on the pagename (eg: `HOM` for Homepage)
@@ -207,5 +209,7 @@ Test IDs are made up of three parts. Generally speaking, test IDs use the follow
 Putting all the parts together in the order `part1-part2-part3` gives you the full ID
 > Example: `A-COM-02` stands for Category: Admin - Page: Content Management - Second test in the testset
 
-# Test Architecture
-For test structure, the `collectData` contract, and the full workflow for writing new tests, see [Process: Delta Setup & Usage](https://github.com/KlimaatHelpdeskInternal/website/wiki/Process-%E2%80%90-Delta-Setup-&-Usage).
+---
+
+## Test Architecture
+For test structure, the `collectData` contract, and the full workflow for writing new tests, see [Process: Delta Setup & Usage](https://github.com/KlimaatHelpdeskInternal/wagtail-helpdesk/wiki/Process-%E2%80%90-Delta-Setup-&-Usage).
