@@ -61,8 +61,8 @@ Whenever an input file changes, run `npm run watch` to re-generate the build.
 
 ### 5. Add the local development variables
 The following steps take place in the repository root of the virtual environment of *klimaat-helpdesk* 
-1. Activate the virtual environment, then run `pip install dotenv`
-2. Add a `.env` file and copy the following template into it (fill out the variables):
+
+1. Add a `.env` file and copy the following template into it (fill out the variables):
 ```
 POSTGRES_NAME=KlimaatHelpdeskDev
 POSTGRES_USER=postgres
